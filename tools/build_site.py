@@ -462,6 +462,8 @@ def main() -> int:
     DIST.mkdir(parents=True, exist_ok=True)
     shutil.rmtree(DIST, ignore_errors=True)
     DIST.mkdir(parents=True, exist_ok=True)
+    # GitHub Pages would otherwise run Jekyll and could drop files.
+    (DIST / ".nojekyll").write_text("", encoding="utf-8")
     copy_static()
 
     volume_reports = []

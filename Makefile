@@ -4,11 +4,14 @@ VOL   ?= vol01
 START ?= 1
 LIMIT ?= 0
 
+# GitHub Pages serves this repository at https://<owner>.github.io/<repo>/
+PAGES_BASE ?= /$(notdir $(CURDIR))
+
 IMAGE      := nanpo-tools
 DOCKER     := docker
 DOCKER_RUN := $(DOCKER) run --rm --user $(shell id -u):$(shell id -g) -e HOME=/tmp -v "$$PWD":/work
 
-.PHONY: setup fetch ocr build smoke edit serve check clean
+.PHONY: setup fetch ocr build smoke edit serve check deploy clean
 
 setup:
 	$(DOCKER) build -t $(IMAGE) .
@@ -51,6 +54,10 @@ check:
 report:
 	$(DOCKER_RUN) -w /work $(IMAGE) \
 		python tools/cer.py --volume $(VOL)
+
+deploy:
+	SITE_BASE=$(PAGES_BASE) $(MAKE) build
+	./tools/deploy_pages.sh
 
 font:
 	$(DOCKER) run --rm -v "$$PWD":/work -w /work python:3.11-slim sh -c \

@@ -185,8 +185,19 @@ Transcription conventions:
 
 ## Deployment
 
-`dist/` is self-contained and can be deployed to GitHub Pages or Cloudflare
-Pages. If the site is served under a subpath, set `SITE_BASE` at build time:
+`dist/` is self-contained and is published to GitHub Pages from the
+`gh-pages` branch. To rebuild and publish the current tree:
+
+```bash
+make deploy
+```
+
+The target builds with `SITE_BASE=/nanpouroku` (override with
+`PAGES_BASE=/other make deploy`) and force-pushes `dist/` as a single commit,
+so the page images do not pile up in history. GitHub Pages serves the branch
+root; `dist/.nojekyll` stops Jekyll from touching the output.
+
+If the site is served under a different subpath, set `SITE_BASE` at build time:
 
 ```bash
 SITE_BASE=/nanpouroku make build
