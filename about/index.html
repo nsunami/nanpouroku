@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>このサイトについて — 南方録 全文</title>
+  <meta name="description" content="国立公文書館所蔵『南方録』の高精細画像とOCR全文を読む。">
+  <link rel="stylesheet" href="/nanpouroku/static/style.css">
+</head>
+<body class="">
+  <header class="site-header">
+    <a class="brand" href="/nanpouroku/">南方録<span>全文</span></a>
+    <nav aria-label="主要ナビゲーション">
+      <a href="/nanpouroku/vol01/">第一冊</a>
+      <a href="/nanpouroku/translation/">現代語訳</a>
+      <a href="/nanpouroku/volumes/">冊子一覧</a>
+      <a href="/nanpouroku/search/">検索</a>
+      <a href="/nanpouroku/progress/">校正状況</a>
+      <a href="/nanpouroku/about/">このサイトについて</a>
+    </nav>
+  </header>
+
+  <main>
+<header class="page-heading">
+  <p class="kicker">About</p>
+  <h1>このサイトについて</h1>
+</header>
+<div class="prose prose--wide">
+  <h2>底本</h2>
+<p>国立公文書館デジタルアーカイブ所蔵『南方録』（請求番号 199-0313）全10冊を用います。各冊は56丁から79丁、合計537丁です。</p>
+<ul>
+<li><a href="https://www.digital.archives.go.jp/item/4350741">第一冊（item 4350741）</a></li>
+<li><a href="https://www.digital.archives.go.jp/item/4350742">第二冊（item 4350742）</a></li>
+<li><a href="https://www.digital.archives.go.jp/item/4350743">第三冊（item 4350743）</a></li>
+<li>第四冊（item 4351520）</li>
+<li>第五冊（item 4351521）</li>
+<li>第六冊（item 4351522）</li>
+<li>第七冊（item 4351523）</li>
+<li>第八冊（item 4351524）</li>
+<li>第九冊（item 4351525）</li>
+<li>第十冊（item 4351526）</li>
+</ul>
+<p>原本は江戸期の写本で、公開されている画像は国立公文書館デジタルアーカイブのIIIF画像です。1丁（見開き）は原寸6,300×4,100ピクセルで、本サイトでは左右のページをそれぞれ3,000ピクセルで取得しています。</p>
+<h2>OCR</h2>
+<p>本文の初期テキストは、国立国会図書館の<strong>NDL古典籍OCR-Lite</strong>で作成しています。GPUを必要としないモデルで、くずし字の行をまとめて認識します。</p>
+<ul>
+<li>使用コミット：<code>39e076f3807840e44256eb8d0796301192a15b73</code></li>
+<li>ライセンス：CC BY 4.0</li>
+<li>処理時間：1ページあたり約2秒（2コアのCPU環境）</li>
+</ul>
+<p>OCRは行の位置（バウンディングボックス）と信頼度も出力します。信頼度の低い行は本文中で淡色表示になります。</p>
+<p>底本画像の右下には国立公文書館の撮影ラベル（「国立公文書館 / National Archives of Japan」）があります。これは原本の本文ではないため、OCR入力時にマスクし、テキストからは除外しています。表示画像には来歴表示として残しています。</p>
+<h2>校正</h2>
+<p>ページごとに次の三段階の状態を持ちます。</p>
+<ul>
+<li><strong>OCR未校正</strong>：OCR出力をそのまま表示</li>
+<li><strong>要確認</strong>：人が触れ、未解決の疑問が残るページ</li>
+<li><strong>校正済</strong>：原本画像と照合して本文を確認したページ</li>
+</ul>
+<p>校正の表記方針は次のとおりです。</p>
+<ul>
+<li>歴史的仮名遣い・旧字体を原則として残す</li>
+<li>行の区切りを保つ</li>
+<li>判読不能字は <code>□</code></li>
+<li>補読は <code>〔　〕</code></li>
+<li>不確実な読みは <code>（？）</code></li>
+<li>旁注・割注は本文と区別し、必要に応じて <code>marginalia</code> / <code>gloss</code> として扱う</li>
+</ul>
+<p>OCRは変体仮名・異体字を標準的な文字に正規化します。したがって本サイトの本文は、字形レベルの厳密な翻刻ではなく、<strong>表記を読むための正書法レベルの翻刻</strong>です。字形の相違は原本画像で確認してください。</p>
+<h2>現代語訳</h2>
+<p>第一冊 p009 の一部を、現代語訳の試験公開として掲載しています。</p>
+<ul>
+<li>原文と現代語訳を並べた読書用ページ</li>
+<li>原文は折りたたみ可能</li>
+<li>訳注と用語集</li>
+<li>原文と訳の状態を別々に表示（OCR未校正／要確認／校正済、AI下訳／要確認／校正済）</li>
+</ul>
+<p>現代語訳は、著作権の保護期間が満了した底本から独自に訳したものです。既存の公刊訳をコピーしたものではありません。AIによる下訳を含み、人の確認を経るまで確定訳ではありません。</p>
+<h2>構成</h2>
+<p>底本は10冊からなりますが、伝統的な七巻（覚書・会・棚・書院・台子・墨引・滅後）とは冊数が一致しません。現在は冊子単位で公開し、各冊の冒頭・見出し・内容から巻の対応を調査しています。</p>
+<h2>技術</h2>
+<p>サイトはPythonで生成する静的サイトです。OCRデータと校正データを分離し、校正はJSONで保存します。</p>
+<ul>
+<li><code>ocr/</code>：OCRの機械出力（再生成可能）</li>
+<li><code>text/</code>：人が編集する校正データ</li>
+<li><code>images/</code>：IIIFから取得した画像とWebP派生物</li>
+<li><code>dist/</code>：生成された静的サイト</li>
+</ul>
+<h2>謝辞</h2>
+<p>底本画像を公開している国立公文書館デジタルアーカイブ、およびOCRプログラムを公開している国立国会図書館に感謝します。</p>
+</div>
+  </main>
+
+  <footer class="site-footer">
+    <p>底本：国立公文書館デジタルアーカイブ「南方録」（請求番号 199-0313）</p>
+    <p>OCR：NDL古典籍OCR-Lite（国立国会図書館、CC BY 4.0）／OCR文は未校正を含みます。</p>
+    <p><a href="/nanpouroku/rights/">利用と出典</a> · <a href="/nanpouroku/progress/">校正状況</a></p>
+  </footer>
+
+</body>
+</html>
