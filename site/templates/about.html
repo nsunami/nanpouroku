@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+
+{% block title %}このサイトについて — 南方録 全文{% endblock %}
+
+{% block content %}
+<header class="page-heading">
+  <p class="kicker">About</p>
+  <h1>このサイトについて</h1>
+</header>
+<div class="prose prose--wide">
+  {{ about_html|safe }}
+</div>
+{% endblock %}

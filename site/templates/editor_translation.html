@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>現代語訳の校正 — {{ volume.title }} {{ page_id }}</title>
+<style>
+  :root { --paper:#f7f2e8; --paper-2:#fffdf8; --ink:#1f1b16; --muted:#6f6252; --line:#ded2bd; --accent:#8b3a2e; --amber:#8a5a12; --green:#2f6b4f; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font-family:system-ui,-apple-system,"Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif; font-size:14px; }
+  a { color:var(--accent); }
+  header.editor-header { position:sticky; top:0; z-index:20; display:flex; flex-wrap:wrap; align-items:center; gap:.7rem; padding:.7rem 1rem; background:rgba(247,242,232,.96); border-bottom:1px solid var(--line); backdrop-filter:blur(8px); }
+  .editor-header h1 { margin:0; font-size:1rem; }
+  .editor-header .meta { color:var(--muted); font-size:.75rem; }
+  .editor-header .spacer { flex:1; }
+  .editor-header select, .editor-header button, .editor-header a.button { padding:.35rem .55rem; border:1px solid var(--line); border-radius:3px; background:var(--paper-2); color:var(--ink); font:inherit; cursor:pointer; }
+  .editor-header button.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .editor-header .save-status { color:var(--muted); font-size:.75rem; min-width:10rem; text-align:right; }
+  main.editor { display:grid; grid-template-columns:minmax(280px,40%) minmax(360px,60%); gap:1rem; padding:1rem; align-items:start; }
+  .image-panel { position:sticky; top:4rem; }
+  .image-panel img { display:block; width:100%; border:1px solid var(--line); }
+  .source-lines { margin-top:.8rem; max-height:36vh; overflow:auto; border:1px solid var(--line); background:var(--paper-2); padding:.4rem .6rem; }
+  .source-lines h2 { margin:.2rem 0 .4rem; font-size:.75rem; color:var(--muted); font-weight:500; }
+  .source-lines li { list-style:none; display:grid; grid-template-columns:3.6rem 1fr; gap:.4rem; padding:.12rem 0; border-top:1px solid #f1e9db; font-family:"Hiragino Mincho ProN","Yu Mincho",serif; font-size:.82rem; line-height:1.6; }
+  .source-lines ul { margin:0; padding:0; }
+  .source-lines .id { color:var(--muted); font-family:ui-monospace,SFMono-Regular,Consolas,monospace; font-size:.66rem; }
+  .editor-panel { min-width:0; }
+  .field { margin-bottom:.8rem; }
+  .field label { display:block; margin-bottom:.2rem; color:var(--muted); font-size:.72rem; }
+  .field input[type="text"], .field textarea, .passage textarea, .passage input[type="text"] { width:100%; padding:.4rem .5rem; border:1px solid var(--line); background:#fff; font:inherit; }
+  .field textarea, .passage textarea { resize:vertical; }
+  .passage { border:1px solid var(--line); background:var(--paper-2); padding:.8rem; margin-bottom:.9rem; }
+  .passage__head { display:flex; flex-wrap:wrap; align-items:center; gap:.4rem; margin-bottom:.6rem; }
+  .passage__head .number { color:var(--accent); font-family:ui-monospace,SFMono-Regular,Consolas,monospace; font-size:.72rem; }
+  .passage__head input[type="text"] { flex:1 1 220px; }
+  .passage__head select { padding:.2rem .3rem; border:1px solid var(--line); background:var(--paper); font:inherit; font-size:.75rem; }
+  .passage__head button { padding:.18rem .4rem; border:1px solid var(--line); background:var(--paper); font:inherit; font-size:.72rem; cursor:pointer; }
+  .passage label { display:block; margin:.5rem 0 .2rem; color:var(--muted); font-size:.7rem; }
+  .passage .modern { font-family:"Hiragino Mincho ProN","Yu Mincho",serif; font-size:1rem; line-height:1.9; }
+  .passage .original { font-family:"Hiragino Mincho ProN","Yu Mincho",serif; font-size:.9rem; line-height:1.8; }
+  .source-ref { margin:.35rem 0; color:var(--muted); font-size:.7rem; }
+  .notes { margin-top:.6rem; border-top:1px solid #f1e9db; padding-top:.5rem; }
+  .notes h3 { margin:0 0 .3rem; color:var(--muted); font-size:.72rem; font-weight:500; }
+  .note-row { display:grid; grid-template-columns:8rem 1fr auto; gap:.35rem; margin-bottom:.35rem; align-items:start; }
+  .note-row input, .note-row textarea { width:100%; padding:.3rem .4rem; border:1px solid var(--line); background:#fff; font:inherit; font-size:.8rem; }
+  .note-row textarea { min-height:2.2rem; resize:vertical; }
+  .note-row button { padding:.15rem .35rem; border:1px solid var(--line); background:var(--paper); font-size:.7rem; cursor:pointer; }
+  .add-note, .add-passage { padding:.3rem .55rem; border:1px solid var(--line); background:var(--paper); font:inherit; font-size:.75rem; cursor:pointer; }
+  .error { padding:1rem; border:1px solid #d9a3a3; background:#fbeeee; color:#8b2e2e; }
+  @media (max-width:900px) { main.editor { grid-template-columns:1fr; } .image-panel { position:static; } .source-lines { max-height:20vh; } }
+</style>
+</head>
+<body>
+<header class="editor-header">
+  <h1>{{ volume.title }} {{ page_id }} 現代語訳</h1>
+  <span class="meta">原文と訳を照合して校正</span>
+  <label>訳の状態
+    <select id="status">
+      <option value="ai-draft">AI下訳</option>
+      <option value="review">要確認</option>
+      <option value="reviewed">校正済</option>
+    </select>
+  </label>
+  <button class="primary" id="save">保存</button>
+  <span class="save-status" id="save-status"></span>
+  <span class="spacer"></span>
+  <a class="button" href="{{ site_url }}" target="_blank" rel="noopener">サイトで見る</a>
+  <a class="button" href="/edit/{{ volume.id }}/{{ page_id }}">原文を校正</a>
+  <a class="button" href="/">ページ一覧</a>
+</header>
+
+<main class="editor" data-api="/api/translation/{{ volume.id }}/{{ page_id }}">
+  <section class="image-panel">
+    <img id="page-image" alt="{{ page_id }} の原本画像">
+    <div class="source-lines">
+      <h2>原文（翻刻）</h2>
+      <ul id="source-lines"></ul>
+    </div>
+  </section>
+
+  <section class="editor-panel">
+    <div class="field">
+      <label for="title">訳のタイトル</label>
+      <input id="title" type="text" placeholder="例：集雲庵と宗啓">
+    </div>
+    <div class="field">
+      <label for="page-note">ページ注記</label>
+      <textarea id="page-note" rows="2" placeholder="この訳全体に関する注記"></textarea>
+    </div>
+    <div class="field">
+      <label for="translator">訳者・レビュー者</label>
+      <input id="translator" type="text" placeholder="例：AI下訳 / 山田（レビュー）">
+    </div>
+
+    <div id="passages"></div>
+    <button class="add-passage" id="add-passage">＋ 節を追加</button>
+  </section>
+</main>
+
+<datalist id="glossary-terms"></datalist>
+
+<script>
+(() => {
+  const apiUrl = document.querySelector("main.editor").dataset.api;
+  const image = document.getElementById("page-image");
+  const sourceList = document.getElementById("source-lines");
+  const passagesEl = document.getElementById("passages");
+  const statusEl = document.getElementById("status");
+  const titleEl = document.getElementById("title");
+  const pageNoteEl = document.getElementById("page-note");
+  const translatorEl = document.getElementById("translator");
+  const saveStatus = document.getElementById("save-status");
+  const saveButton = document.getElementById("save");
+  const glossaryList = document.getElementById("glossary-terms");
+
+  let data = null;
+  let state = null;
+  let dirty = false;
+
+  const STATUS_LABELS = { "ai-draft": "AI下訳", "review": "要確認", "reviewed": "校正済" };
+
+  function escapeHtml(value) {
+    return String(value ?? "").replace(/[&<>"']/g, (char) => {
+      switch (char) {
+        case "&": return "&amp;";
+        case "<": return "&lt;";
+        case ">": return "&gt;";
+        case '"': return "&quot;";
+        default: return "&#39;";
+      }
+    });
+  }
+
+  function sourceLabel(passage) {
+    const ranges = passage.source?.ranges || [];
+    return ranges.map((range) => {
+      const lines = range.lines || [];
+      const page = String(range.page || "").replace(/^vol\d+-/, "");
+      if (!lines.length) return page;
+      return lines.length > 1 ? `${page} ${lines[0]}–${lines[lines.length - 1]}` : `${page} ${lines[0]}`;
+    }).join(" / ");
+  }
+
+  function renderSourceLines() {
+    sourceList.innerHTML = (data.source_lines || [])
+      .map((line) => `<li><span class="id">${escapeHtml(line.id)}</span><span>${escapeHtml(line.text)}</span></li>`)
+      .join("");
+  }
+
+  function renderGlossary() {
+    glossaryList.innerHTML = (data.glossary || [])
+      .map((term) => `<option value="${escapeHtml(term.term)}">${escapeHtml(term.summary || "")}</option>`)
+      .join("");
+  }
+
+  function renderPassages() {
+    passagesEl.innerHTML = state.passages.map((passage, index) => {
+      const notes = (passage.notes || []).map((note, noteIndex) => `
+        <div class="note-row" data-note-index="${noteIndex}">
+          <input type="text" data-field="term" list="glossary-terms" value="${escapeHtml(note.term)}" placeholder="用語">
+          <textarea data-field="text" placeholder="訳注">${escapeHtml(note.text)}</textarea>
+          <button type="button" data-action="remove-note">削除</button>
+        </div>`).join("");
+      return `
+        <section class="passage" data-index="${index}">
+          <div class="passage__head">
+            <span class="number">${String(index + 1).padStart(2, "0")}</span>
+            <input type="text" data-field="title" value="${escapeHtml(passage.title)}" placeholder="節の見出し">
+            <select data-field="status">
+              <option value="ai-draft"${passage.status === "ai-draft" ? " selected" : ""}>AI下訳</option>
+              <option value="review"${passage.status === "review" ? " selected" : ""}>要確認</option>
+              <option value="reviewed"${passage.status === "reviewed" ? " selected" : ""}>校正済</option>
+            </select>
+            <button type="button" data-action="remove-passage">節を削除</button>
+          </div>
+          <div class="source-ref">原本：${escapeHtml(sourceLabel(passage) || "（未設定）")}</div>
+          <label>原文</label>
+          <textarea class="original" data-field="original" rows="3">${escapeHtml(passage.original)}</textarea>
+          <label>現代語訳</label>
+          <textarea class="modern" data-field="modern" rows="4">${escapeHtml(passage.modern)}</textarea>
+          <div class="notes">
+            <h3>訳注</h3>
+            <div class="note-rows">${notes}</div>
+            <button type="button" class="add-note" data-action="add-note">＋ 訳注を追加</button>
+          </div>
+        </section>`;
+    }).join("");
+  }
+
+  function markDirty() {
+    dirty = true;
+    saveStatus.textContent = "未保存の変更があります";
+  }
+
+  function bindPassageInput(event) {
+    const field = event.target.dataset.field;
+    if (!field) return;
+    const passageEl = event.target.closest(".passage");
+    const passage = state.passages[Number(passageEl.dataset.index)];
+    if (!passage) return;
+    passage[field] = event.target.value;
+    markDirty();
+  }
+
+  function bindNoteInput(event) {
+    const field = event.target.dataset.field;
+    if (!field) return;
+    const row = event.target.closest(".note-row");
+    const passageEl = event.target.closest(".passage");
+    const passage = state.passages[Number(passageEl.dataset.index)];
+    const note = passage.notes[Number(row.dataset.noteIndex)];
+    note[field] = event.target.value;
+    markDirty();
+  }
+
+  passagesEl.addEventListener("input", (event) => {
+    if (event.target.closest(".note-row")) bindNoteInput(event);
+    else bindPassageInput(event);
+  });
+
+  passagesEl.addEventListener("change", (event) => {
+    if (event.target.dataset.field === "status") bindPassageInput(event);
+  });
+
+  passagesEl.addEventListener("click", (event) => {
+    const button = event.target.closest("button[data-action]");
+    if (!button) return;
+    const passageEl = button.closest(".passage");
+    const passage = state.passages[Number(passageEl.dataset.index)];
+
+    if (button.dataset.action === "remove-passage") {
+      state.passages.splice(Number(passageEl.dataset.index), 1);
+      markDirty();
+      renderPassages();
+      return;
+    }
+    if (button.dataset.action === "add-note") {
+      passage.notes.push({ term: "", text: "" });
+      markDirty();
+      renderPassages();
+      return;
+    }
+    if (button.dataset.action === "remove-note") {
+      const noteIndex = Number(button.closest(".note-row").dataset.noteIndex);
+      passage.notes.splice(noteIndex, 1);
+      markDirty();
+      renderPassages();
+    }
+  });
+
+  document.getElementById("add-passage").addEventListener("click", () => {
+    state.passages.push({
+      id: `${state.page_id}-${Date.now()}`,
+      title: "",
+      original: "",
+      modern: "",
+      notes: [],
+      source: { ranges: [] },
+      status: "ai-draft",
+    });
+    markDirty();
+    renderPassages();
+  });
+
+  statusEl.addEventListener("change", () => { state.status = statusEl.value; markDirty(); });
+  titleEl.addEventListener("input", () => { state.title = titleEl.value; markDirty(); });
+  pageNoteEl.addEventListener("input", () => { state.note = pageNoteEl.value; markDirty(); });
+  translatorEl.addEventListener("input", () => { state.translator = translatorEl.value; markDirty(); });
+
+  async function save() {
+    saveButton.disabled = true;
+    saveStatus.textContent = "保存中…";
+    try {
+      const response = await fetch(apiUrl, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(state),
+      });
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      const result = await response.json();
+      dirty = false;
+      saveStatus.textContent = `保存しました ${new Date(result.updated_at).toLocaleTimeString("ja-JP")}`;
+    } catch (error) {
+      console.error(error);
+      saveStatus.textContent = "保存に失敗しました";
+    } finally {
+      saveButton.disabled = false;
+    }
+  }
+
+  saveButton.addEventListener("click", save);
+  document.addEventListener("keydown", (event) => {
+    if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "s") {
+      event.preventDefault();
+      save();
+    }
+  });
+  window.addEventListener("beforeunload", (event) => {
+    if (!dirty) return;
+    event.preventDefault();
+    event.returnValue = "";
+  });
+
+  fetch(apiUrl)
+    .then((response) => {
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      return response.json();
+    })
+    .then((payload) => {
+      data = payload;
+      state = payload.translation;
+      image.src = payload.image_url;
+      statusEl.value = state.status || "ai-draft";
+      titleEl.value = state.title || "";
+      pageNoteEl.value = state.note || "";
+      translatorEl.value = state.translator || "";
+      state.passages = state.passages || [];
+      renderSourceLines();
+      renderGlossary();
+      renderPassages();
+    })
+    .catch((error) => {
+      console.error(error);
+      passagesEl.innerHTML = `<p class="error">翻訳データを読み込めませんでした：${escapeHtml(error.message)}</p>`;
+    });
+})();
+</script>
+</body>
+</html>

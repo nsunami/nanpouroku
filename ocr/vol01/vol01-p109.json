@@ -1,0 +1,166 @@
+{
+  "page_id": "vol01-p109",
+  "volume": "vol01",
+  "spread": 55,
+  "side": "right",
+  "source": {
+    "archive": "国立公文書館デジタルアーカイブ",
+    "item_id": "4350741",
+    "canvas_id": "C102559310200",
+    "canvas_index": 55,
+    "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C102559310200/iiif/M2018052914124843446_0055.jp2/pct:50,0,50,100/3000,/0/native.jpg",
+    "license": "PD"
+  },
+  "engine": {
+    "name": "NDL古典籍OCR-Lite",
+    "version": "39e076f3807840e44256eb8d0796301192a15b73",
+    "license": "CC BY 4.0"
+  },
+  "image": {
+    "width": 2305,
+    "height": 3000
+  },
+  "preprocessing": {
+    "stamp_mask": {
+      "sides": [
+        "right"
+      ],
+      "x_min": 0.8,
+      "y_min": 0.93
+    },
+    "discarded_lines": 0
+  },
+  "lines": [
+    {
+      "id": "l0001",
+      "ocr_id": 0,
+      "bbox": [
+        [
+          1254,
+          678
+        ],
+        [
+          1254,
+          2367
+        ],
+        [
+          1464,
+          678
+        ],
+        [
+          1464,
+          2367
+        ]
+      ],
+      "text": "実山自筆本書授合",
+      "confidence": 0.823,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0002",
+      "ocr_id": 1,
+      "bbox": [
+        [
+          1060,
+          703
+        ],
+        [
+          1060,
+          1699
+        ],
+        [
+          1248,
+          703
+        ],
+        [
+          1248,
+          1699
+        ]
+      ],
+      "text": "無相達者也",
+      "confidence": 0.8,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0003",
+      "ocr_id": 2,
+      "bbox": [
+        [
+          741,
+          2041
+        ],
+        [
+          741,
+          2362
+        ],
+        [
+          920,
+          2041
+        ],
+        [
+          920,
+          2362
+        ]
+      ],
+      "text": "道桂",
+      "confidence": 0.82,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0004",
+      "ocr_id": 3,
+      "bbox": [
+        [
+          641,
+          2203
+        ],
+        [
+          641,
+          2438
+        ],
+        [
+          725,
+          2203
+        ],
+        [
+          725,
+          2438
+        ]
+      ],
+      "text": "朱印",
+      "confidence": 0.715,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0005",
+      "ocr_id": 4,
+      "bbox": [
+        [
+          241,
+          532
+        ],
+        [
+          241,
+          2674
+        ],
+        [
+          394,
+          532
+        ],
+        [
+          394,
+          2674
+        ]
+      ],
+      "text": "前シテ能一郡七月十一日本貞",
+      "confidence": 0.5,
+      "vertical": true,
+      "type": "body"
+    }
+  ],
+  "raw_text": "実山自筆本書授合\n無相達者也\n道桂\n朱印\n前シテ能一郡七月十一日本貞"
+}

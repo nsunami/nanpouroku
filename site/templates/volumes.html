@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+
+{% block title %}冊子一覧 — 南方録 全文{% endblock %}
+
+{% block content %}
+<header class="page-heading">
+  <p class="kicker">全10冊</p>
+  <h1>冊子一覧</h1>
+  <p class="lead">国立公文書館本『南方録』は、第一冊から第十冊までの10冊からなります。現在は第一冊を公開中です。</p>
+</header>
+
+<div class="volume-list">
+  {% for item in volumes %}
+  <article class="volume-list__item {% if not item.fetched %}is-pending{% endif %}">
+    <div class="volume-list__number">{{ loop.index }}</div>
+    <div class="volume-list__body">
+      <h2>
+        {% if item.url %}
+        <a href="{{ item.url }}">{{ item.volume.title }}</a>
+        {% else %}
+        {{ item.volume.title }}
+        {% endif %}
+      </h2>
+      <p class="meta">{{ item.volume.label }} · {{ item.volume.spreads }}丁（{{ item.volume.pages }}ページ）</p>
+      {% if item.fetched %}
+      <div class="stat-line">
+        <span>公開 {{ item.stats.total }}ページ</span>
+        <span>OCR未校正 {{ item.stats.ocr }}</span>
+        <span>要確認 {{ item.stats.review }}</span>
+        <span>校正済 {{ item.stats.proofread }}</span>
+      </div>
+      <div class="bar" aria-label="校正率 {{ item.stats.proofread_percent }}%">
+        <span style="width: {{ item.stats.proofread_percent }}%"></span>
+      </div>
+      {% else %}
+      <p class="pending-note">未取得</p>
+      {% endif %}
+    </div>
+  </article>
+  {% endfor %}
+</div>
+
+<p class="footnote">第十冊までの全537丁を、第一冊から順に公開・校正していく予定です。</p>
+{% endblock %}

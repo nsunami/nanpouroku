@@ -1,0 +1,72 @@
+{
+  "page_id": "vol01-p009",
+  "status": "review",
+  "lines": [
+    {
+      "id": "l0001",
+      "text": "集雲庵今猶南宗寺内に有城ノ市中兵火",
+      "type": "body",
+      "note": "",
+      "deleted": false
+    },
+    {
+      "id": "l0002",
+      "text": "ノ時南宗寺集雲菴も焼亡シヌ今ハ集雲庵",
+      "type": "body",
+      "note": "「も」は推定（OCR「片」）。「今ハ」はOCR「今ク」。",
+      "deleted": false
+    },
+    {
+      "id": "l0003",
+      "text": "は沢庵和尚再興セル宗啓ハ利休茶道高",
+      "type": "body",
+      "note": "「セル」はOCR「せうる」。",
+      "deleted": false
+    },
+    {
+      "id": "l0004",
+      "text": "弟也利休元ゟ禅法ニ参シテ露地ノ法ヲ了会",
+      "type": "body",
+      "note": "OCR「第」を「弟」に。",
+      "deleted": false
+    },
+    {
+      "id": "l0005",
+      "text": "シ叢林清規ニ因テ諸事ヲモトツカレタルハ勿論",
+      "type": "body",
+      "note": "OCR「程林」を「叢林」に。",
+      "deleted": false
+    },
+    {
+      "id": "l0006",
+      "text": "ナレトモ此宗啓ヲ門弟ニ設テ後殊ニ清親ヲタシ",
+      "type": "body",
+      "note": "「清親」は清規か人名か未詳。",
+      "deleted": false
+    },
+    {
+      "id": "l0007",
+      "text": "真味ヲ喫著シ茶道内外益熟セリ故ニコノ",
+      "type": "body",
+      "note": "",
+      "deleted": false
+    },
+    {
+      "id": "l0008",
+      "text": "啓ニヲイテ書院台子并路地草庵微細ニ不残相",
+      "type": "body",
+      "note": "「并」はOCR「不」、「微細」はOCR「泥に」か。",
+      "deleted": false
+    },
+    {
+      "id": "l0009",
+      "text": "伝ト云々休ノ遺言ニモ我子孫茶ヲ好ムモノ",
+      "type": "body",
+      "note": "「遺言」はOCR「遺中」。",
+      "deleted": false
+    }
+  ],
+  "page_note": "画像と照合した暫定翻刻。未詳箇所は行注記を参照。",
+  "proofreader": "",
+  "updated_at": "2026-11-28T00:00:00Z"
+}

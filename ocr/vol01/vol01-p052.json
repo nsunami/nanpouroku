@@ -1,0 +1,270 @@
+{
+  "page_id": "vol01-p052",
+  "volume": "vol01",
+  "spread": 26,
+  "side": "left",
+  "source": {
+    "archive": "国立公文書館デジタルアーカイブ",
+    "item_id": "4350741",
+    "canvas_id": "C102559307300",
+    "canvas_index": 26,
+    "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C102559307300/iiif/M2018052914124843446_0026.jp2/pct:0,0,50,100/3000,/0/native.jpg",
+    "license": "PD"
+  },
+  "engine": {
+    "name": "NDL古典籍OCR-Lite",
+    "version": "39e076f3807840e44256eb8d0796301192a15b73",
+    "license": "CC BY 4.0"
+  },
+  "image": {
+    "width": 2305,
+    "height": 3000
+  },
+  "preprocessing": {
+    "stamp_mask": {
+      "sides": [
+        "right"
+      ],
+      "x_min": 0.8,
+      "y_min": 0.93
+    },
+    "discarded_lines": 0
+  },
+  "lines": [
+    {
+      "id": "l0001",
+      "ocr_id": 0,
+      "bbox": [
+        [
+          2059,
+          621
+        ],
+        [
+          2059,
+          1224
+        ],
+        [
+          2215,
+          621
+        ],
+        [
+          2215,
+          1224
+        ]
+      ],
+      "text": "○露地部",
+      "confidence": 0.807,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0002",
+      "ocr_id": 1,
+      "bbox": [
+        [
+          1881,
+          475
+        ],
+        [
+          1881,
+          1913
+        ],
+        [
+          2030,
+          475
+        ],
+        [
+          2030,
+          1913
+        ]
+      ],
+      "text": "本来白露地元号口伝",
+      "confidence": 0.865,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0003",
+      "ocr_id": 2,
+      "bbox": [
+        [
+          1696,
+          481
+        ],
+        [
+          1696,
+          1921
+        ],
+        [
+          1872,
+          481
+        ],
+        [
+          1872,
+          1921
+        ]
+      ],
+      "text": "腰掛附壱腰掛中樞入",
+      "confidence": 0.853,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0004",
+      "ocr_id": 3,
+      "bbox": [
+        [
+          1532,
+          503
+        ],
+        [
+          1532,
+          832
+        ],
+        [
+          1672,
+          503
+        ],
+        [
+          1672,
+          832
+        ]
+      ],
+      "text": "肴板",
+      "confidence": 0.836,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0005",
+      "ocr_id": 4,
+      "bbox": [
+        [
+          1351,
+          494
+        ],
+        [
+          1351,
+          650
+        ],
+        [
+          1494,
+          494
+        ],
+        [
+          1494,
+          650
+        ]
+      ],
+      "text": "飯",
+      "confidence": 0.706,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0006",
+      "ocr_id": 5,
+      "bbox": [
+        [
+          1190,
+          493
+        ],
+        [
+          1190,
+          879
+        ],
+        [
+          1332,
+          493
+        ],
+        [
+          1332,
+          879
+        ]
+      ],
+      "text": "香隠",
+      "confidence": 0.628,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0007",
+      "ocr_id": 6,
+      "bbox": [
+        [
+          1010,
+          487
+        ],
+        [
+          1010,
+          1087
+        ],
+        [
+          1143,
+          487
+        ],
+        [
+          1143,
+          1087
+        ]
+      ],
+      "text": "木栽ヤウ",
+      "confidence": 0.789,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0008",
+      "ocr_id": 7,
+      "bbox": [
+        [
+          841,
+          487
+        ],
+        [
+          841,
+          1634
+        ],
+        [
+          971,
+          487
+        ],
+        [
+          971,
+          1634
+        ]
+      ],
+      "text": "トヒ石附名アル石",
+      "confidence": 0.814,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0009",
+      "ocr_id": 8,
+      "bbox": [
+        [
+          648,
+          491
+        ],
+        [
+          648,
+          2563
+        ],
+        [
+          825,
+          491
+        ],
+        [
+          825,
+          2563
+        ]
+      ],
+      "text": "手水鉢附蓋附手水鉢高下",
+      "confidence": 0.853,
+      "vertical": true,
+      "type": "body"
+    }
+  ],
+  "raw_text": "○露地部\n本来白露地元号口伝\n腰掛附壱腰掛中樞入\n肴板\n飯\n香隠\n木栽ヤウ\nトヒ石附名アル石\n手水鉢附蓋附手水鉢高下"
+}

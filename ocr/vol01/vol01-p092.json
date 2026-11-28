@@ -1,0 +1,270 @@
+{
+  "page_id": "vol01-p092",
+  "volume": "vol01",
+  "spread": 46,
+  "side": "left",
+  "source": {
+    "archive": "国立公文書館デジタルアーカイブ",
+    "item_id": "4350741",
+    "canvas_id": "C102559309300",
+    "canvas_index": 46,
+    "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C102559309300/iiif/M2018052914124843446_0046.jp2/pct:0,0,50,100/3000,/0/native.jpg",
+    "license": "PD"
+  },
+  "engine": {
+    "name": "NDL古典籍OCR-Lite",
+    "version": "39e076f3807840e44256eb8d0796301192a15b73",
+    "license": "CC BY 4.0"
+  },
+  "image": {
+    "width": 2305,
+    "height": 3000
+  },
+  "preprocessing": {
+    "stamp_mask": {
+      "sides": [
+        "right"
+      ],
+      "x_min": 0.8,
+      "y_min": 0.93
+    },
+    "discarded_lines": 0
+  },
+  "lines": [
+    {
+      "id": "l0001",
+      "ocr_id": 0,
+      "bbox": [
+        [
+          2031,
+          474
+        ],
+        [
+          2031,
+          870
+        ],
+        [
+          2163,
+          474
+        ],
+        [
+          2163,
+          870
+        ]
+      ],
+      "text": "八月朔日",
+      "confidence": 0.696,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0002",
+      "ocr_id": 1,
+      "bbox": [
+        [
+          1855,
+          490
+        ],
+        [
+          1855,
+          896
+        ],
+        [
+          1977,
+          490
+        ],
+        [
+          1977,
+          896
+        ]
+      ],
+      "text": "十四夜",
+      "confidence": 0.607,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0003",
+      "ocr_id": 2,
+      "bbox": [
+        [
+          1681,
+          482
+        ],
+        [
+          1681,
+          908
+        ],
+        [
+          1807,
+          482
+        ],
+        [
+          1807,
+          908
+        ]
+      ],
+      "text": "一十五夜",
+      "confidence": 0.69,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0004",
+      "ocr_id": 3,
+      "bbox": [
+        [
+          1493,
+          651
+        ],
+        [
+          1493,
+          2452
+        ],
+        [
+          1631,
+          651
+        ],
+        [
+          1631,
+          2452
+        ]
+      ],
+      "text": "十六夜イサヨイ十七夜立致十八夜居待",
+      "confidence": 0.835,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0005",
+      "ocr_id": 4,
+      "bbox": [
+        [
+          1331,
+          627
+        ],
+        [
+          1331,
+          2427
+        ],
+        [
+          1453,
+          627
+        ],
+        [
+          1453,
+          2427
+        ]
+      ],
+      "text": "十九夜臥待廿日已上望後五夜ト称ス",
+      "confidence": 0.838,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0006",
+      "ocr_id": 5,
+      "bbox": [
+        [
+          1157,
+          462
+        ],
+        [
+          1157,
+          1522
+        ],
+        [
+          1279,
+          462
+        ],
+        [
+          1279,
+          1522
+        ]
+      ],
+      "text": "九月九日重陽",
+      "confidence": 0.741,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0007",
+      "ocr_id": 6,
+      "bbox": [
+        [
+          986,
+          477
+        ],
+        [
+          986,
+          896
+        ],
+        [
+          1107,
+          477
+        ],
+        [
+          1107,
+          896
+        ]
+      ],
+      "text": "十三夜",
+      "confidence": 0.597,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0008",
+      "ocr_id": 7,
+      "bbox": [
+        [
+          800,
+          475
+        ],
+        [
+          800,
+          1353
+        ],
+        [
+          939,
+          475
+        ],
+        [
+          939,
+          1353
+        ]
+      ],
+      "text": "暮株九月尽",
+      "confidence": 0.737,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0009",
+      "ocr_id": 8,
+      "bbox": [
+        [
+          638,
+          476
+        ],
+        [
+          638,
+          930
+        ],
+        [
+          756,
+          476
+        ],
+        [
+          756,
+          930
+        ]
+      ],
+      "text": "十月朔日",
+      "confidence": 0.661,
+      "vertical": true,
+      "type": "body"
+    }
+  ],
+  "raw_text": "八月朔日\n十四夜\n一十五夜\n十六夜イサヨイ十七夜立致十八夜居待\n十九夜臥待廿日已上望後五夜ト称ス\n九月九日重陽\n十三夜\n暮株九月尽\n十月朔日"
+}

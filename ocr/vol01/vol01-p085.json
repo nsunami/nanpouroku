@@ -1,0 +1,322 @@
+{
+  "page_id": "vol01-p085",
+  "volume": "vol01",
+  "spread": 43,
+  "side": "right",
+  "source": {
+    "archive": "国立公文書館デジタルアーカイブ",
+    "item_id": "4350741",
+    "canvas_id": "C102559309000",
+    "canvas_index": 43,
+    "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C102559309000/iiif/M2018052914124843446_0043.jp2/pct:50,0,50,100/3000,/0/native.jpg",
+    "license": "PD"
+  },
+  "engine": {
+    "name": "NDL古典籍OCR-Lite",
+    "version": "39e076f3807840e44256eb8d0796301192a15b73",
+    "license": "CC BY 4.0"
+  },
+  "image": {
+    "width": 2305,
+    "height": 3000
+  },
+  "preprocessing": {
+    "stamp_mask": {
+      "sides": [
+        "right"
+      ],
+      "x_min": 0.8,
+      "y_min": 0.93
+    },
+    "discarded_lines": 0
+  },
+  "lines": [
+    {
+      "id": "l0001",
+      "ocr_id": 0,
+      "bbox": [
+        [
+          1442,
+          639
+        ],
+        [
+          1442,
+          2443
+        ],
+        [
+          1598,
+          639
+        ],
+        [
+          1598,
+          2443
+        ]
+      ],
+      "text": "折敷盆食ツキ杓子合皿",
+      "confidence": 0.782,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0002",
+      "ocr_id": 2,
+      "bbox": [
+        [
+          1289,
+          636
+        ],
+        [
+          1289,
+          2539
+        ],
+        [
+          1428,
+          636
+        ],
+        [
+          1428,
+          2539
+        ]
+      ],
+      "text": "宛木皿不正酒次カン十ヘ",
+      "confidence": 0.7,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0003",
+      "ocr_id": 1,
+      "bbox": [
+        [
+          1306,
+          2226
+        ],
+        [
+          1306,
+          2525
+        ],
+        [
+          1433,
+          2226
+        ],
+        [
+          1433,
+          2525
+        ]
+      ],
+      "text": "カンナへ",
+      "confidence": 0.344,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0004",
+      "ocr_id": 3,
+      "bbox": [
+        [
+          1097,
+          655
+        ],
+        [
+          1097,
+          2564
+        ],
+        [
+          1246,
+          655
+        ],
+        [
+          1246,
+          2564
+        ]
+      ],
+      "text": "水次香煎入",
+      "confidence": 0.525,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0005",
+      "ocr_id": 4,
+      "bbox": [
+        [
+          935,
+          895
+        ],
+        [
+          935,
+          1828
+        ],
+        [
+          1068,
+          895
+        ],
+        [
+          1068,
+          1828
+        ]
+      ],
+      "text": "品々雅二右之一口各之",
+      "confidence": 0.78,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0006",
+      "ocr_id": 5,
+      "bbox": [
+        [
+          743,
+          504
+        ],
+        [
+          743,
+          980
+        ],
+        [
+          902,
+          504
+        ],
+        [
+          902,
+          980
+        ]
+      ],
+      "text": "長飯台",
+      "confidence": 0.44,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0007",
+      "ocr_id": 6,
+      "bbox": [
+        [
+          739,
+          532
+        ],
+        [
+          739,
+          1776
+        ],
+        [
+          900,
+          532
+        ],
+        [
+          900,
+          1776
+        ]
+      ],
+      "text": "長飯臺小飯臺",
+      "confidence": 0.508,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0008",
+      "ocr_id": 7,
+      "bbox": [
+        [
+          576,
+          486
+        ],
+        [
+          576,
+          1018
+        ],
+        [
+          717,
+          486
+        ],
+        [
+          717,
+          1018
+        ]
+      ],
+      "text": "鉢ノ一旦ハ",
+      "confidence": 0.616,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0009",
+      "ocr_id": 8,
+      "bbox": [
+        [
+          405,
+          639
+        ],
+        [
+          405,
+          2539
+        ],
+        [
+          563,
+          639
+        ],
+        [
+          563,
+          2539
+        ]
+      ],
+      "text": "応量器鉢子杭微毛箸",
+      "confidence": 0.792,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0010",
+      "ocr_id": 9,
+      "bbox": [
+        [
+          242,
+          647
+        ],
+        [
+          242,
+          2490
+        ],
+        [
+          392,
+          647
+        ],
+        [
+          392,
+          2490
+        ]
+      ],
+      "text": "副毛紀中膝巾折敷紙羽帯",
+      "confidence": 0.837,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0011",
+      "ocr_id": 10,
+      "bbox": [
+        [
+          44,
+          667
+        ],
+        [
+          44,
+          1093
+        ],
+        [
+          183,
+          667
+        ],
+        [
+          183,
+          1093
+        ]
+      ],
+      "text": "折水桶",
+      "confidence": 0.63,
+      "vertical": true,
+      "type": "body"
+    }
+  ],
+  "raw_text": "折敷盆食ツキ杓子合皿\n宛木皿不正酒次カン十ヘ\nカンナへ\n水次香煎入\n品々雅二右之一口各之\n長飯台\n長飯臺小飯臺\n鉢ノ一旦ハ\n応量器鉢子杭微毛箸\n副毛紀中膝巾折敷紙羽帯\n折水桶"
+}

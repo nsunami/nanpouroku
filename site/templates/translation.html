@@ -1,0 +1,90 @@
+{% extends "base.html" %}
+
+{% block title %}{{ translation.title }} 現代語訳 — 南方録 全文{% endblock %}
+{% block description %}{{ translation.volume.title }} {{ translation.slug }} の現代語訳。{{ translation.status_label }}。{% endblock %}
+
+{% block content %}
+<article class="translation-page">
+  <header class="translation-header">
+    <p class="breadcrumb">
+      <a href="{{ url('/translation/') }}">現代語訳</a> /
+      <a href="{{ url('/translation/' ~ translation.volume.id ~ '/') }}">{{ translation.volume.title }}</a> /
+      {{ translation.slug }}
+    </p>
+    <h1>{{ translation.title }}</h1>
+    <p class="meta">{{ translation.volume.label }} {{ translation.slug }} · {{ translation.passages|length }}節</p>
+    <div class="badges">
+      <span class="badge badge--{{ translation.source_status }}">原文 {{ translation.source_status_label }}</span>
+      <span class="badge badge--translation">{{ translation.status_label }}</span>
+      <a class="badge badge--link" href="{{ translation.facsimile_url }}">原本を見る</a>
+      <a class="badge badge--link" href="{{ translation.glossary_url }}">用語集</a>
+    </div>
+    {% if translation.note %}
+    <p class="notice">{{ translation.note }}</p>
+    {% endif %}
+  </header>
+
+  <div class="translation-toolbar">
+    <button type="button" data-action="toggle-originals">原文を隠す</button>
+  </div>
+
+  <div class="translation-passages">
+    {% for passage in translation.passages %}
+    <section class="translation-passage" id="{{ passage.id }}">
+      <header class="translation-passage__head">
+        <span class="passage-number">{{ '%02d'|format(loop.index) }}</span>
+        <h2>{{ passage.title }}</h2>
+        <span class="meta">{{ passage.source_label }}</span>
+      </header>
+
+      <details class="original" open>
+        <summary>原文</summary>
+        <p class="original-text">{{ passage.original }}</p>
+      </details>
+
+      <div class="modern-text">
+        <p>{{ passage.modern }}</p>
+      </div>
+
+      {% if passage.notes %}
+      <aside class="translation-notes">
+        <h3>訳注</h3>
+        <ul>
+          {% for note in passage.notes %}
+          <li>
+            {% if note.url %}
+            <a href="{{ note.url }}">{{ note.term }}</a>
+            {% else %}
+            <span class="term">{{ note.term }}</span>
+            {% endif %}
+            — {{ note.text }}
+          </li>
+          {% endfor %}
+        </ul>
+      </aside>
+      {% endif %}
+
+      <p class="source-link">
+        <a href="{{ passage.source_url }}">原本を見る（{{ passage.source_label }}）→</a>
+      </p>
+    </section>
+    {% endfor %}
+  </div>
+
+  <nav class="page-nav" aria-label="翻訳ページ移動">
+    <a class="page-nav__link" href="{{ translation.facsimile_url }}">
+      <span class="page-nav__dir">← 原本</span>
+      <span>{{ translation.slug }}</span>
+    </a>
+    <a class="page-nav__link page-nav__link--center" href="{{ url('/translation/') }}">現代語訳目次</a>
+    <a class="page-nav__link page-nav__link--right" href="{{ translation.glossary_url }}">
+      <span class="page-nav__dir">用語集 →</span>
+      <span>用語を引く</span>
+    </a>
+  </nav>
+</article>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url('/static/translation.js') }}" defer></script>
+{% endblock %}

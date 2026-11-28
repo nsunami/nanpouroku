@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+
+{% block title %}用語集 — 南方録 全文{% endblock %}
+
+{% block content %}
+<header class="page-heading">
+  <p class="kicker">Glossary</p>
+  <h1>用語集</h1>
+  <p class="lead">現代語訳と原文に登場する茶道・歴史用語の簡単な解説です。</p>
+</header>
+
+<div class="glossary">
+  {% for term in terms %}
+  <article class="glossary-entry" id="{{ term.slug }}">
+    <h2>{{ term.term }} <span class="reading">{{ term.reading }}</span></h2>
+    <p class="summary">{{ term.summary }}</p>
+    <p>{{ term.body }}</p>
+  </article>
+  {% endfor %}
+</div>
+
+<p class="footnote">
+  <a href="{{ url('/translation/') }}">現代語訳に戻る →</a>
+</p>
+{% endblock %}

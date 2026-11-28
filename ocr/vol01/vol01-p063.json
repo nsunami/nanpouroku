@@ -1,0 +1,270 @@
+{
+  "page_id": "vol01-p063",
+  "volume": "vol01",
+  "spread": 32,
+  "side": "right",
+  "source": {
+    "archive": "国立公文書館デジタルアーカイブ",
+    "item_id": "4350741",
+    "canvas_id": "C102559307900",
+    "canvas_index": 32,
+    "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C102559307900/iiif/M2018052914124843446_0032.jp2/pct:50,0,50,100/3000,/0/native.jpg",
+    "license": "PD"
+  },
+  "engine": {
+    "name": "NDL古典籍OCR-Lite",
+    "version": "39e076f3807840e44256eb8d0796301192a15b73",
+    "license": "CC BY 4.0"
+  },
+  "image": {
+    "width": 2305,
+    "height": 3000
+  },
+  "preprocessing": {
+    "stamp_mask": {
+      "sides": [
+        "right"
+      ],
+      "x_min": 0.8,
+      "y_min": 0.93
+    },
+    "discarded_lines": 0
+  },
+  "lines": [
+    {
+      "id": "l0001",
+      "ocr_id": 0,
+      "bbox": [
+        [
+          1396,
+          496
+        ],
+        [
+          1396,
+          1952
+        ],
+        [
+          1541,
+          496
+        ],
+        [
+          1541,
+          1952
+        ]
+      ],
+      "text": "客手水ツカイテ後座に入事",
+      "confidence": 0.87,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0002",
+      "ocr_id": 1,
+      "bbox": [
+        [
+          1230,
+          487
+        ],
+        [
+          1230,
+          2159
+        ],
+        [
+          1371,
+          487
+        ],
+        [
+          1371,
+          2159
+        ]
+      ],
+      "text": "亭主出テ挨拶メ茶ヲ点スル事",
+      "confidence": 0.889,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0003",
+      "ocr_id": 2,
+      "bbox": [
+        [
+          1052,
+          655
+        ],
+        [
+          1052,
+          2253
+        ],
+        [
+          1195,
+          655
+        ],
+        [
+          1195,
+          2253
+        ]
+      ],
+      "text": "作用差掛一々ノ次第ハコヽニ略ス",
+      "confidence": 0.87,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0004",
+      "ocr_id": 3,
+      "bbox": [
+        [
+          892,
+          493
+        ],
+        [
+          892,
+          2319
+        ],
+        [
+          1025,
+          493
+        ],
+        [
+          1025,
+          2319
+        ]
+      ],
+      "text": "客前へ茶出ス法客茶を喫スル法",
+      "confidence": 0.886,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0005",
+      "ocr_id": 4,
+      "bbox": [
+        [
+          710,
+          663
+        ],
+        [
+          710,
+          1723
+        ],
+        [
+          850,
+          663
+        ],
+        [
+          850,
+          1723
+        ]
+      ],
+      "text": "順勝手逆勝手ノ別",
+      "confidence": 0.849,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0006",
+      "ocr_id": 5,
+      "bbox": [
+        [
+          535,
+          479
+        ],
+        [
+          535,
+          1849
+        ],
+        [
+          675,
+          479
+        ],
+        [
+          675,
+          1849
+        ]
+      ],
+      "text": "茶具客ゟ所望〆見ル事",
+      "confidence": 0.885,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0007",
+      "ocr_id": 6,
+      "bbox": [
+        [
+          363,
+          652
+        ],
+        [
+          363,
+          1780
+        ],
+        [
+          496,
+          652
+        ],
+        [
+          496,
+          1780
+        ]
+      ],
+      "text": "作用差控ハコヽニ略ス",
+      "confidence": 0.851,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0008",
+      "ocr_id": 7,
+      "bbox": [
+        [
+          206,
+          484
+        ],
+        [
+          206,
+          1144
+        ],
+        [
+          324,
+          484
+        ],
+        [
+          324,
+          1144
+        ]
+      ],
+      "text": "一淡茶ノ事",
+      "confidence": 0.731,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0009",
+      "ocr_id": 8,
+      "bbox": [
+        [
+          10,
+          488
+        ],
+        [
+          10,
+          1248
+        ],
+        [
+          136,
+          488
+        ],
+        [
+          136,
+          1248
+        ]
+      ],
+      "text": "後ノ炭ノ事",
+      "confidence": 0.768,
+      "vertical": true,
+      "type": "body"
+    }
+  ],
+  "raw_text": "客手水ツカイテ後座に入事\n亭主出テ挨拶メ茶ヲ点スル事\n作用差掛一々ノ次第ハコヽニ略ス\n客前へ茶出ス法客茶を喫スル法\n順勝手逆勝手ノ別\n茶具客ゟ所望〆見ル事\n作用差控ハコヽニ略ス\n一淡茶ノ事\n後ノ炭ノ事"
+}

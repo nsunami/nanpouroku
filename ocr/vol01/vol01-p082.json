@@ -1,0 +1,374 @@
+{
+  "page_id": "vol01-p082",
+  "volume": "vol01",
+  "spread": 41,
+  "side": "left",
+  "source": {
+    "archive": "国立公文書館デジタルアーカイブ",
+    "item_id": "4350741",
+    "canvas_id": "C102559308800",
+    "canvas_index": 41,
+    "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C102559308800/iiif/M2018052914124843446_0041.jp2/pct:0,0,50,100/3000,/0/native.jpg",
+    "license": "PD"
+  },
+  "engine": {
+    "name": "NDL古典籍OCR-Lite",
+    "version": "39e076f3807840e44256eb8d0796301192a15b73",
+    "license": "CC BY 4.0"
+  },
+  "image": {
+    "width": 2305,
+    "height": 3000
+  },
+  "preprocessing": {
+    "stamp_mask": {
+      "sides": [
+        "right"
+      ],
+      "x_min": 0.8,
+      "y_min": 0.93
+    },
+    "discarded_lines": 0
+  },
+  "lines": [
+    {
+      "id": "l0001",
+      "ocr_id": 0,
+      "bbox": [
+        [
+          2096,
+          987
+        ],
+        [
+          2096,
+          1168
+        ],
+        [
+          2189,
+          987
+        ],
+        [
+          2189,
+          1168
+        ]
+      ],
+      "text": "木地",
+      "confidence": 0.614,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0002",
+      "ocr_id": 3,
+      "bbox": [
+        [
+          2024,
+          615
+        ],
+        [
+          2024,
+          2429
+        ],
+        [
+          2184,
+          615
+        ],
+        [
+          2184,
+          2429
+        ]
+      ],
+      "text": "片口木地陶器カ子ノ物",
+      "confidence": 0.49,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0003",
+      "ocr_id": 2,
+      "bbox": [
+        [
+          2052,
+          2021
+        ],
+        [
+          2052,
+          2426
+        ],
+        [
+          2174,
+          2021
+        ],
+        [
+          2174,
+          2426
+        ]
+      ],
+      "text": "カ子ノ物",
+      "confidence": 0.343,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0004",
+      "ocr_id": 1,
+      "bbox": [
+        [
+          2050,
+          669
+        ],
+        [
+          2050,
+          925
+        ],
+        [
+          2141,
+          669
+        ],
+        [
+          2141,
+          925
+        ]
+      ],
+      "text": "片口",
+      "confidence": 0.639,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0005",
+      "ocr_id": 4,
+      "bbox": [
+        [
+          2017,
+          965
+        ],
+        [
+          2017,
+          1280
+        ],
+        [
+          2080,
+          965
+        ],
+        [
+          2080,
+          1280
+        ]
+      ],
+      "text": "ウスヌリ",
+      "confidence": 0.62,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0006",
+      "ocr_id": 5,
+      "bbox": [
+        [
+          1825,
+          500
+        ],
+        [
+          1825,
+          871
+        ],
+        [
+          1967,
+          500
+        ],
+        [
+          1967,
+          871
+        ]
+      ],
+      "text": "蓋置",
+      "confidence": 0.757,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0007",
+      "ocr_id": 6,
+      "bbox": [
+        [
+          1680,
+          673
+        ],
+        [
+          1680,
+          2292
+        ],
+        [
+          1819,
+          673
+        ],
+        [
+          1819,
+          2292
+        ]
+      ],
+      "text": "予夜写火卓引切",
+      "confidence": 0.702,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0008",
+      "ocr_id": 7,
+      "bbox": [
+        [
+          1498,
+          692
+        ],
+        [
+          1498,
+          1737
+        ],
+        [
+          1629,
+          692
+        ],
+        [
+          1629,
+          1737
+        ]
+      ],
+      "text": "置やウ置所口伝た",
+      "confidence": 0.826,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0009",
+      "ocr_id": 8,
+      "bbox": [
+        [
+          1322,
+          500
+        ],
+        [
+          1322,
+          945
+        ],
+        [
+          1449,
+          500
+        ],
+        [
+          1449,
+          945
+        ]
+      ],
+      "text": "水コボシ",
+      "confidence": 0.631,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0010",
+      "ocr_id": 9,
+      "bbox": [
+        [
+          1151,
+          675
+        ],
+        [
+          1151,
+          1969
+        ],
+        [
+          1288,
+          675
+        ],
+        [
+          1288,
+          1969
+        ]
+      ],
+      "text": "百桶ノトヂメ白銅",
+      "confidence": 0.676,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0011",
+      "ocr_id": 10,
+      "bbox": [
+        [
+          987,
+          683
+        ],
+        [
+          987,
+          990
+        ],
+        [
+          1097,
+          683
+        ],
+        [
+          1097,
+          990
+        ]
+      ],
+      "text": "片口",
+      "confidence": 0.709,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0012",
+      "ocr_id": 11,
+      "bbox": [
+        [
+          798,
+          498
+        ],
+        [
+          798,
+          1630
+        ],
+        [
+          945,
+          498
+        ],
+        [
+          945,
+          1630
+        ]
+      ],
+      "text": "帕帽帕紫",
+      "confidence": 0.548,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0013",
+      "ocr_id": 12,
+      "bbox": [
+        [
+          633,
+          668
+        ],
+        [
+          633,
+          2613
+        ],
+        [
+          767,
+          668
+        ],
+        [
+          767,
+          2613
+        ]
+      ],
+      "text": "タミヤウ用ヤウナツメ等包ヤウ",
+      "confidence": 0.729,
+      "vertical": true,
+      "type": "body"
+    }
+  ],
+  "raw_text": "木地\n片口木地陶器カ子ノ物\nカ子ノ物\n片口\nウスヌリ\n蓋置\n予夜写火卓引切\n置やウ置所口伝た\n水コボシ\n百桶ノトヂメ白銅\n片口\n帕帽帕紫\nタミヤウ用ヤウナツメ等包ヤウ"
+}

@@ -1,0 +1,296 @@
+{
+  "page_id": "vol01-p091",
+  "volume": "vol01",
+  "spread": 46,
+  "side": "right",
+  "source": {
+    "archive": "国立公文書館デジタルアーカイブ",
+    "item_id": "4350741",
+    "canvas_id": "C102559309300",
+    "canvas_index": 46,
+    "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C102559309300/iiif/M2018052914124843446_0046.jp2/pct:50,0,50,100/3000,/0/native.jpg",
+    "license": "PD"
+  },
+  "engine": {
+    "name": "NDL古典籍OCR-Lite",
+    "version": "39e076f3807840e44256eb8d0796301192a15b73",
+    "license": "CC BY 4.0"
+  },
+  "image": {
+    "width": 2305,
+    "height": 3000
+  },
+  "preprocessing": {
+    "stamp_mask": {
+      "sides": [
+        "right"
+      ],
+      "x_min": 0.8,
+      "y_min": 0.93
+    },
+    "discarded_lines": 0
+  },
+  "lines": [
+    {
+      "id": "l0001",
+      "ocr_id": 0,
+      "bbox": [
+        [
+          1480,
+          485
+        ],
+        [
+          1480,
+          894
+        ],
+        [
+          1601,
+          485
+        ],
+        [
+          1601,
+          894
+        ]
+      ],
+      "text": "六月朔日",
+      "confidence": 0.758,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0002",
+      "ocr_id": 1,
+      "bbox": [
+        [
+          1316,
+          678
+        ],
+        [
+          1316,
+          995
+        ],
+        [
+          1445,
+          678
+        ],
+        [
+          1445,
+          995
+        ]
+      ],
+      "text": "水室",
+      "confidence": 0.745,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0003",
+      "ocr_id": 2,
+      "bbox": [
+        [
+          1147,
+          494
+        ],
+        [
+          1147,
+          654
+        ],
+        [
+          1302,
+          494
+        ],
+        [
+          1302,
+          654
+        ]
+      ],
+      "text": "晦日晦日",
+      "confidence": 0.601,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0004",
+      "ocr_id": 3,
+      "bbox": [
+        [
+          1132,
+          1220
+        ],
+        [
+          1132,
+          1569
+        ],
+        [
+          1262,
+          1220
+        ],
+        [
+          1262,
+          1569
+        ]
+      ],
+      "text": "十一",
+      "confidence": 0.346,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0005",
+      "ocr_id": 4,
+      "bbox": [
+        [
+          946,
+          666
+        ],
+        [
+          946,
+          1265
+        ],
+        [
+          1099,
+          666
+        ],
+        [
+          1099,
+          1265
+        ]
+      ],
+      "text": "水無月抜",
+      "confidence": 0.729,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0006",
+      "ocr_id": 5,
+      "bbox": [
+        [
+          787,
+          473
+        ],
+        [
+          787,
+          801
+        ],
+        [
+          931,
+          473
+        ],
+        [
+          931,
+          801
+        ]
+      ],
+      "text": "立株",
+      "confidence": 0.657,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0007",
+      "ocr_id": 6,
+      "bbox": [
+        [
+          619,
+          466
+        ],
+        [
+          619,
+          986
+        ],
+        [
+          750,
+          466
+        ],
+        [
+          750,
+          986
+        ]
+      ],
+      "text": "七夕",
+      "confidence": 0.464,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0008",
+      "ocr_id": 7,
+      "bbox": [
+        [
+          437,
+          453
+        ],
+        [
+          437,
+          1151
+        ],
+        [
+          580,
+          453
+        ],
+        [
+          580,
+          1151
+        ]
+      ],
+      "text": "画蘭盆会",
+      "confidence": 0.739,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0009",
+      "ocr_id": 8,
+      "bbox": [
+        [
+          280,
+          465
+        ],
+        [
+          280,
+          1270
+        ],
+        [
+          414,
+          465
+        ],
+        [
+          414,
+          1270
+        ]
+      ],
+      "text": "十五日中元",
+      "confidence": 0.636,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0010",
+      "ocr_id": 9,
+      "bbox": [
+        [
+          92,
+          646
+        ],
+        [
+          92,
+          1025
+        ],
+        [
+          225,
+          646
+        ],
+        [
+          225,
+          1025
+        ]
+      ],
+      "text": "角夏",
+      "confidence": 0.658,
+      "vertical": true,
+      "type": "body"
+    }
+  ],
+  "raw_text": "六月朔日\n水室\n晦日晦日\n十一\n水無月抜\n立株\n七夕\n画蘭盆会\n十五日中元\n角夏"
+}

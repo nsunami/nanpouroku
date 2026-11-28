@@ -1,0 +1,270 @@
+{
+  "page_id": "vol01-p093",
+  "volume": "vol01",
+  "spread": 47,
+  "side": "right",
+  "source": {
+    "archive": "国立公文書館デジタルアーカイブ",
+    "item_id": "4350741",
+    "canvas_id": "C102559309400",
+    "canvas_index": 47,
+    "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C102559309400/iiif/M2018052914124843446_0047.jp2/pct:50,0,50,100/3000,/0/native.jpg",
+    "license": "PD"
+  },
+  "engine": {
+    "name": "NDL古典籍OCR-Lite",
+    "version": "39e076f3807840e44256eb8d0796301192a15b73",
+    "license": "CC BY 4.0"
+  },
+  "image": {
+    "width": 2305,
+    "height": 3000
+  },
+  "preprocessing": {
+    "stamp_mask": {
+      "sides": [
+        "right"
+      ],
+      "x_min": 0.8,
+      "y_min": 0.93
+    },
+    "discarded_lines": 0
+  },
+  "lines": [
+    {
+      "id": "l0001",
+      "ocr_id": 0,
+      "bbox": [
+        [
+          1468,
+          671
+        ],
+        [
+          1468,
+          1239
+        ],
+        [
+          1589,
+          671
+        ],
+        [
+          1589,
+          1239
+        ]
+      ],
+      "text": "開炉ノ節",
+      "confidence": 0.736,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0002",
+      "ocr_id": 1,
+      "bbox": [
+        [
+          1288,
+          666
+        ],
+        [
+          1288,
+          1011
+        ],
+        [
+          1425,
+          666
+        ],
+        [
+          1425,
+          1011
+        ]
+      ],
+      "text": "残菊",
+      "confidence": 0.648,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0003",
+      "ocr_id": 2,
+      "bbox": [
+        [
+          1123,
+          666
+        ],
+        [
+          1123,
+          1022
+        ],
+        [
+          1232,
+          666
+        ],
+        [
+          1232,
+          1022
+        ]
+      ],
+      "text": "童子",
+      "confidence": 0.649,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0004",
+      "ocr_id": 3,
+      "bbox": [
+        [
+          956,
+          650
+        ],
+        [
+          956,
+          964
+        ],
+        [
+          1078,
+          650
+        ],
+        [
+          1078,
+          964
+        ]
+      ],
+      "text": "五日",
+      "confidence": 0.639,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0005",
+      "ocr_id": 4,
+      "bbox": [
+        [
+          763,
+          800
+        ],
+        [
+          763,
+          1672
+        ],
+        [
+          907,
+          800
+        ],
+        [
+          907,
+          1672
+        ]
+      ],
+      "text": "達磨大師正忌",
+      "confidence": 0.837,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0006",
+      "ocr_id": 5,
+      "bbox": [
+        [
+          615,
+          615
+        ],
+        [
+          615,
+          1408
+        ],
+        [
+          740,
+          615
+        ],
+        [
+          740,
+          1408
+        ]
+      ],
+      "text": "十五日下元",
+      "confidence": 0.639,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0007",
+      "ocr_id": 6,
+      "bbox": [
+        [
+          430,
+          821
+        ],
+        [
+          430,
+          1131
+        ],
+        [
+          587,
+          821
+        ],
+        [
+          587,
+          1131
+        ]
+      ],
+      "text": "結悦",
+      "confidence": 0.804,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0008",
+      "ocr_id": 7,
+      "bbox": [
+        [
+          264,
+          664
+        ],
+        [
+          264,
+          992
+        ],
+        [
+          369,
+          664
+        ],
+        [
+          369,
+          992
+        ]
+      ],
+      "text": "廿九日",
+      "confidence": 0.766,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0009",
+      "ocr_id": 8,
+      "bbox": [
+        [
+          48,
+          807
+        ],
+        [
+          48,
+          2609
+        ],
+        [
+          206,
+          807
+        ],
+        [
+          206,
+          2609
+        ]
+      ],
+      "text": "大黒菴紹鴎一閑居士正忌弘治元乙卯",
+      "confidence": 0.834,
+      "vertical": true,
+      "type": "body"
+    }
+  ],
+  "raw_text": "開炉ノ節\n残菊\n童子\n五日\n達磨大師正忌\n十五日下元\n結悦\n廿九日\n大黒菴紹鴎一閑居士正忌弘治元乙卯"
+}

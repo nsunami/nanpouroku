@@ -1,0 +1,114 @@
+{
+  "page_id": "vol01-p104",
+  "volume": "vol01",
+  "spread": 52,
+  "side": "left",
+  "source": {
+    "archive": "国立公文書館デジタルアーカイブ",
+    "item_id": "4350741",
+    "canvas_id": "C102559309900",
+    "canvas_index": 52,
+    "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C102559309900/iiif/M2018052914124843446_0052.jp2/pct:0,0,50,100/3000,/0/native.jpg",
+    "license": "PD"
+  },
+  "engine": {
+    "name": "NDL古典籍OCR-Lite",
+    "version": "39e076f3807840e44256eb8d0796301192a15b73",
+    "license": "CC BY 4.0"
+  },
+  "image": {
+    "width": 2305,
+    "height": 3000
+  },
+  "preprocessing": {
+    "stamp_mask": {
+      "sides": [
+        "right"
+      ],
+      "x_min": 0.8,
+      "y_min": 0.93
+    },
+    "discarded_lines": 0
+  },
+  "lines": [
+    {
+      "id": "l0001",
+      "ocr_id": 0,
+      "bbox": [
+        [
+          1991,
+          466
+        ],
+        [
+          1991,
+          979
+        ],
+        [
+          2138,
+          466
+        ],
+        [
+          2138,
+          979
+        ]
+      ],
+      "text": "中板本式",
+      "confidence": 0.859,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0002",
+      "ocr_id": 1,
+      "bbox": [
+        [
+          1450,
+          625
+        ],
+        [
+          1450,
+          2443
+        ],
+        [
+          1606,
+          625
+        ],
+        [
+          1606,
+          2443
+        ]
+      ],
+      "text": "右之外一々不レ出レ目ニハマヽニ記スモノハ各",
+      "confidence": 0.875,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0003",
+      "ocr_id": 2,
+      "bbox": [
+        [
+          1268,
+          683
+        ],
+        [
+          1268,
+          1789
+        ],
+        [
+          1427,
+          683
+        ],
+        [
+          1427,
+          1789
+        ]
+      ],
+      "text": "秘事口伝アル目承也",
+      "confidence": 0.867,
+      "vertical": true,
+      "type": "body"
+    }
+  ],
+  "raw_text": "中板本式\n右之外一々不レ出レ目ニハマヽニ記スモノハ各\n秘事口伝アル目承也"
+}

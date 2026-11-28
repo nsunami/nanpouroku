@@ -1,0 +1,270 @@
+{
+  "page_id": "vol01-p102",
+  "volume": "vol01",
+  "spread": 51,
+  "side": "left",
+  "source": {
+    "archive": "国立公文書館デジタルアーカイブ",
+    "item_id": "4350741",
+    "canvas_id": "C102559309800",
+    "canvas_index": 51,
+    "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C102559309800/iiif/M2018052914124843446_0051.jp2/pct:0,0,50,100/3000,/0/native.jpg",
+    "license": "PD"
+  },
+  "engine": {
+    "name": "NDL古典籍OCR-Lite",
+    "version": "39e076f3807840e44256eb8d0796301192a15b73",
+    "license": "CC BY 4.0"
+  },
+  "image": {
+    "width": 2305,
+    "height": 3000
+  },
+  "preprocessing": {
+    "stamp_mask": {
+      "sides": [
+        "right"
+      ],
+      "x_min": 0.8,
+      "y_min": 0.93
+    },
+    "discarded_lines": 0
+  },
+  "lines": [
+    {
+      "id": "l0001",
+      "ocr_id": 0,
+      "bbox": [
+        [
+          2003,
+          480
+        ],
+        [
+          2003,
+          1505
+        ],
+        [
+          2133,
+          480
+        ],
+        [
+          2133,
+          1505
+        ]
+      ],
+      "text": "西湖家二",
+      "confidence": 0.593,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0002",
+      "ocr_id": 1,
+      "bbox": [
+        [
+          1802,
+          461
+        ],
+        [
+          1802,
+          2190
+        ],
+        [
+          1950,
+          461
+        ],
+        [
+          1950,
+          2190
+        ]
+      ],
+      "text": "徳屋",
+      "confidence": 0.681,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0003",
+      "ocr_id": 2,
+      "bbox": [
+        [
+          1634,
+          498
+        ],
+        [
+          1634,
+          1158
+        ],
+        [
+          1767,
+          498
+        ],
+        [
+          1767,
+          1158
+        ]
+      ],
+      "text": "二種真飾",
+      "confidence": 0.681,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0004",
+      "ocr_id": 3,
+      "bbox": [
+        [
+          1465,
+          503
+        ],
+        [
+          1465,
+          960
+        ],
+        [
+          1602,
+          503
+        ],
+        [
+          1602,
+          960
+        ]
+      ],
+      "text": "六枚盆",
+      "confidence": 0.579,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0005",
+      "ocr_id": 4,
+      "bbox": [
+        [
+          1283,
+          510
+        ],
+        [
+          1283,
+          1041
+        ],
+        [
+          1430,
+          510
+        ],
+        [
+          1430,
+          1041
+        ]
+      ],
+      "text": "真淡茶",
+      "confidence": 0.607,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0006",
+      "ocr_id": 5,
+      "bbox": [
+        [
+          1122,
+          514
+        ],
+        [
+          1122,
+          1324
+        ],
+        [
+          1264,
+          514
+        ],
+        [
+          1264,
+          1324
+        ]
+      ],
+      "text": "名物揃へ五ツ組",
+      "confidence": 0.766,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0007",
+      "ocr_id": 6,
+      "bbox": [
+        [
+          940,
+          505
+        ],
+        [
+          940,
+          1061
+        ],
+        [
+          1079,
+          505
+        ],
+        [
+          1079,
+          1061
+        ]
+      ],
+      "text": "二種一盃",
+      "confidence": 0.661,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0008",
+      "ocr_id": 7,
+      "bbox": [
+        [
+          779,
+          512
+        ],
+        [
+          779,
+          1739
+        ],
+        [
+          906,
+          512
+        ],
+        [
+          906,
+          1739
+        ]
+      ],
+      "text": "名物天目外題結",
+      "confidence": 0.744,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0009",
+      "ocr_id": 8,
+      "bbox": [
+        [
+          599,
+          522
+        ],
+        [
+          599,
+          916
+        ],
+        [
+          716,
+          522
+        ],
+        [
+          716,
+          916
+        ]
+      ],
+      "text": "同其至",
+      "confidence": 0.68,
+      "vertical": true,
+      "type": "body"
+    }
+  ],
+  "raw_text": "西湖家二\n徳屋\n二種真飾\n六枚盆\n真淡茶\n名物揃へ五ツ組\n二種一盃\n名物天目外題結\n同其至"
+}

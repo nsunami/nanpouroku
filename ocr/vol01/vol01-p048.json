@@ -1,0 +1,192 @@
+{
+  "page_id": "vol01-p048",
+  "volume": "vol01",
+  "spread": 24,
+  "side": "left",
+  "source": {
+    "archive": "国立公文書館デジタルアーカイブ",
+    "item_id": "4350741",
+    "canvas_id": "C102559307100",
+    "canvas_index": 24,
+    "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C102559307100/iiif/M2018052914124843446_0024.jp2/pct:0,0,50,100/3000,/0/native.jpg",
+    "license": "PD"
+  },
+  "engine": {
+    "name": "NDL古典籍OCR-Lite",
+    "version": "39e076f3807840e44256eb8d0796301192a15b73",
+    "license": "CC BY 4.0"
+  },
+  "image": {
+    "width": 2305,
+    "height": 3000
+  },
+  "preprocessing": {
+    "stamp_mask": {
+      "sides": [
+        "right"
+      ],
+      "x_min": 0.8,
+      "y_min": 0.93
+    },
+    "discarded_lines": 0
+  },
+  "lines": [
+    {
+      "id": "l0001",
+      "ocr_id": 0,
+      "bbox": [
+        [
+          2022,
+          478
+        ],
+        [
+          2022,
+          2488
+        ],
+        [
+          2161,
+          478
+        ],
+        [
+          2161,
+          2488
+        ]
+      ],
+      "text": "草庵露地浄無塵一味松川主対賓",
+      "confidence": 0.821,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0002",
+      "ocr_id": 1,
+      "bbox": [
+        [
+          1847,
+          484
+        ],
+        [
+          1847,
+          2492
+        ],
+        [
+          1984,
+          484
+        ],
+        [
+          1984,
+          2492
+        ]
+      ],
+      "text": "物外交情淡中趣知心独許棒炉神",
+      "confidence": 0.823,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0003",
+      "ocr_id": 2,
+      "bbox": [
+        [
+          1693,
+          1771
+        ],
+        [
+          1693,
+          2513
+        ],
+        [
+          1814,
+          1771
+        ],
+        [
+          1814,
+          2513
+        ]
+      ],
+      "text": "西山老初書印",
+      "confidence": 0.629,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0004",
+      "ocr_id": 3,
+      "bbox": [
+        [
+          1301,
+          496
+        ],
+        [
+          1301,
+          2499
+        ],
+        [
+          1482,
+          496
+        ],
+        [
+          1482,
+          2499
+        ]
+      ],
+      "text": "実山自筆本書授合無相違者也",
+      "confidence": 0.89,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0005",
+      "ocr_id": 4,
+      "bbox": [
+        [
+          988,
+          1833
+        ],
+        [
+          988,
+          2150
+        ],
+        [
+          1125,
+          1833
+        ],
+        [
+          1125,
+          2150
+        ]
+      ],
+      "text": "道柱",
+      "confidence": 0.845,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0006",
+      "ocr_id": 5,
+      "bbox": [
+        [
+          861,
+          2052
+        ],
+        [
+          861,
+          2284
+        ],
+        [
+          933,
+          2052
+        ],
+        [
+          933,
+          2284
+        ]
+      ],
+      "text": "午印",
+      "confidence": 0.735,
+      "vertical": true,
+      "type": "body"
+    }
+  ],
+  "raw_text": "草庵露地浄無塵一味松川主対賓\n物外交情淡中趣知心独許棒炉神\n西山老初書印\n実山自筆本書授合無相違者也\n道柱\n午印"
+}

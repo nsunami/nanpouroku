@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+
+{% block title %}南方録 全文 — 国立公文書館本{% endblock %}
+{% block description %}国立公文書館所蔵『南方録』の高精細画像とOCR全文を、ページごとに読む。{% endblock %}
+
+{% block content %}
+<section class="hero">
+  <p class="kicker">千利休の茶法を伝える江戸期の茶書</p>
+  <h1>南方録</h1>
+  <p class="lead">
+    国立公文書館デジタルアーカイブ所蔵『南方録』（請求番号 199-0313）の
+    高精細画像と、NDL古典籍OCR-Lite による全文をページごとに公開します。
+  </p>
+  <div class="actions">
+    <a class="button" href="{{ url('/vol01/') }}">第一冊を読む</a>
+    <a class="button button--ghost" href="{{ url('/translation/') }}">現代語訳を読む</a>
+    <a class="button button--ghost" href="{{ url('/about/') }}">このサイトについて</a>
+  </div>
+  <dl class="hero-stats">
+    <div><dt>公開ページ</dt><dd>{{ stats.total }}</dd></div>
+    <div><dt>校正済</dt><dd>{{ stats.proofread }}</dd></div>
+    <div><dt>平均OCR信頼度</dt><dd>{{ '%.2f'|format(stats.average_confidence) }}</dd></div>
+  </dl>
+</section>
+
+<section class="home-grid">
+  <div class="prose">
+    {{ home_html|safe }}
+  </div>
+
+  {% if featured %}
+  <aside class="feature-card">
+    <p class="kicker">いま読めるページ</p>
+    <a href="{{ featured.page.url }}">
+      <img src="{{ featured.page.image['800'] }}"
+           srcset="{{ featured.page.srcset }}"
+           sizes="(max-width: 760px) 100vw, 360px"
+           width="{{ featured.page.width }}" height="{{ featured.page.height }}"
+           alt="{{ featured.page.label }} の画像" loading="lazy">
+    </a>
+    <h2><a href="{{ featured.page.url }}">{{ featured.page.label }}</a></h2>
+    <p class="meta">{{ featured.page.status_label }} · 平均信頼度 {{ '%.2f'|format(featured.page.avg_confidence) }}</p>
+    <p class="excerpt">{{ featured.page.text[:90] }}{% if featured.page.text|length > 90 %}…{% endif %}</p>
+    <a class="text-link" href="{{ featured.page.url }}">このページを開く →</a>
+  </aside>
+  {% endif %}
+</section>
+
+<section class="volume-strip">
+  <div class="section-heading">
+    <h2>冊子</h2>
+    <a class="text-link" href="{{ url('/volumes/') }}">すべて見る →</a>
+  </div>
+  <div class="volume-cards">
+    {% for item in volumes if item.fetched %}
+    <a class="volume-card" href="{{ item.url }}">
+      <span class="volume-card__label">{{ item.volume.label }}</span>
+      <span class="volume-card__title">{{ item.volume.title }}</span>
+      <span class="volume-card__meta">{{ item.stats.total }}ページ · 校正済 {{ item.stats.proofread }}</span>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

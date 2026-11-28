@@ -1,0 +1,296 @@
+{
+  "page_id": "vol01-p010",
+  "volume": "vol01",
+  "spread": 5,
+  "side": "left",
+  "source": {
+    "archive": "国立公文書館デジタルアーカイブ",
+    "item_id": "4350741",
+    "canvas_id": "C102559305200",
+    "canvas_index": 5,
+    "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C102559305200/iiif/M2018052914124843446_0005.jp2/pct:0,0,50,100/3000,/0/native.jpg",
+    "license": "PD"
+  },
+  "engine": {
+    "name": "NDL古典籍OCR-Lite",
+    "version": "39e076f3807840e44256eb8d0796301192a15b73",
+    "license": "CC BY 4.0"
+  },
+  "image": {
+    "width": 2305,
+    "height": 3000
+  },
+  "preprocessing": {
+    "stamp_mask": {
+      "sides": [
+        "right"
+      ],
+      "x_min": 0.8,
+      "y_min": 0.93
+    },
+    "discarded_lines": 0
+  },
+  "lines": [
+    {
+      "id": "l0001",
+      "ocr_id": 0,
+      "bbox": [
+        [
+          2055,
+          502
+        ],
+        [
+          2055,
+          2654
+        ],
+        [
+          2197,
+          502
+        ],
+        [
+          2197,
+          2654
+        ]
+      ],
+      "text": "アラハ貉導きタマワレト申被置シこトノ茶",
+      "confidence": 0.843,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0002",
+      "ocr_id": 1,
+      "bbox": [
+        [
+          1876,
+          523
+        ],
+        [
+          1876,
+          781
+        ],
+        [
+          2013,
+          523
+        ],
+        [
+          2013,
+          781
+        ]
+      ],
+      "text": "人也",
+      "confidence": 0.828,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0003",
+      "ocr_id": 2,
+      "bbox": [
+        [
+          1688,
+          659
+        ],
+        [
+          1688,
+          1770
+        ],
+        [
+          1846,
+          659
+        ],
+        [
+          1846,
+          1770
+        ]
+      ],
+      "text": "利休家伝ノ系如左",
+      "confidence": 0.843,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0004",
+      "ocr_id": 3,
+      "bbox": [
+        [
+          1605,
+          2264
+        ],
+        [
+          1605,
+          2639
+        ],
+        [
+          1707,
+          2264
+        ],
+        [
+          1707,
+          2639
+        ]
+      ],
+      "text": "イツレモ利",
+      "confidence": 0.558,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0005",
+      "ocr_id": 4,
+      "bbox": [
+        [
+          1505,
+          485
+        ],
+        [
+          1505,
+          2607
+        ],
+        [
+          1676,
+          485
+        ],
+        [
+          1676,
+          2607
+        ]
+      ],
+      "text": "利休宗易不審菴抱釜斎休ノ号",
+      "confidence": 0.796,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0006",
+      "ocr_id": 5,
+      "bbox": [
+        [
+          1357,
+          522
+        ],
+        [
+          1357,
+          1172
+        ],
+        [
+          1484,
+          522
+        ],
+        [
+          1484,
+          1172
+        ]
+      ],
+      "text": "少庵宗淳",
+      "confidence": 0.572,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0007",
+      "ocr_id": 6,
+      "bbox": [
+        [
+          1164,
+          525
+        ],
+        [
+          1164,
+          1184
+        ],
+        [
+          1315,
+          525
+        ],
+        [
+          1315,
+          1184
+        ]
+      ],
+      "text": "眼翁道安",
+      "confidence": 0.657,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0008",
+      "ocr_id": 7,
+      "bbox": [
+        [
+          1013,
+          855
+        ],
+        [
+          1013,
+          1153
+        ],
+        [
+          1128,
+          855
+        ],
+        [
+          1128,
+          1153
+        ]
+      ],
+      "text": "宗旦",
+      "confidence": 0.739,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0009",
+      "ocr_id": 8,
+      "bbox": [
+        [
+          818,
+          519
+        ],
+        [
+          818,
+          1187
+        ],
+        [
+          949,
+          519
+        ],
+        [
+          949,
+          1187
+        ]
+      ],
+      "text": "閑翁宗提",
+      "confidence": 0.693,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0010",
+      "ocr_id": 9,
+      "bbox": [
+        [
+          661,
+          515
+        ],
+        [
+          661,
+          1726
+        ],
+        [
+          787,
+          515
+        ],
+        [
+          787,
+          1726
+        ]
+      ],
+      "text": "一翁宗守し宗守",
+      "confidence": 0.735,
+      "vertical": true,
+      "type": "body"
+    }
+  ],
+  "raw_text": "アラハ貉導きタマワレト申被置シこトノ茶\n人也\n利休家伝ノ系如左\nイツレモ利\n利休宗易不審菴抱釜斎休ノ号\n少庵宗淳\n眼翁道安\n宗旦\n閑翁宗提\n一翁宗守し宗守"
+}

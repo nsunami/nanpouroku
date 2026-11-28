@@ -1,0 +1,348 @@
+{
+  "page_id": "vol01-p088",
+  "volume": "vol01",
+  "spread": 44,
+  "side": "left",
+  "source": {
+    "archive": "国立公文書館デジタルアーカイブ",
+    "item_id": "4350741",
+    "canvas_id": "C102559309100",
+    "canvas_index": 44,
+    "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C102559309100/iiif/M2018052914124843446_0044.jp2/pct:0,0,50,100/3000,/0/native.jpg",
+    "license": "PD"
+  },
+  "engine": {
+    "name": "NDL古典籍OCR-Lite",
+    "version": "39e076f3807840e44256eb8d0796301192a15b73",
+    "license": "CC BY 4.0"
+  },
+  "image": {
+    "width": 2305,
+    "height": 3000
+  },
+  "preprocessing": {
+    "stamp_mask": {
+      "sides": [
+        "right"
+      ],
+      "x_min": 0.8,
+      "y_min": 0.93
+    },
+    "discarded_lines": 0
+  },
+  "lines": [
+    {
+      "id": "l0001",
+      "ocr_id": 0,
+      "bbox": [
+        [
+          2041,
+          1065
+        ],
+        [
+          2041,
+          1310
+        ],
+        [
+          2171,
+          1065
+        ],
+        [
+          2171,
+          1310
+        ]
+      ],
+      "text": "上元",
+      "confidence": 0.418,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0002",
+      "ocr_id": 1,
+      "bbox": [
+        [
+          2014,
+          483
+        ],
+        [
+          2014,
+          1977
+        ],
+        [
+          2165,
+          483
+        ],
+        [
+          2165,
+          1977
+        ]
+      ],
+      "text": "十五日上元",
+      "confidence": 0.498,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0003",
+      "ocr_id": 2,
+      "bbox": [
+        [
+          1833,
+          668
+        ],
+        [
+          1833,
+          991
+        ],
+        [
+          1996,
+          668
+        ],
+        [
+          1996,
+          991
+        ]
+      ],
+      "text": "解脱",
+      "confidence": 0.721,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0004",
+      "ocr_id": 3,
+      "bbox": [
+        [
+          1828,
+          533
+        ],
+        [
+          1828,
+          2563
+        ],
+        [
+          1976,
+          533
+        ],
+        [
+          1976,
+          2563
+        ]
+      ],
+      "text": "解脱",
+      "confidence": 0.657,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0005",
+      "ocr_id": 4,
+      "bbox": [
+        [
+          1666,
+          487
+        ],
+        [
+          1666,
+          899
+        ],
+        [
+          1788,
+          487
+        ],
+        [
+          1788,
+          899
+        ]
+      ],
+      "text": "二月朔日",
+      "confidence": 0.707,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0006",
+      "ocr_id": 5,
+      "bbox": [
+        [
+          1481,
+          672
+        ],
+        [
+          1481,
+          1036
+        ],
+        [
+          1612,
+          672
+        ],
+        [
+          1612,
+          1036
+        ]
+      ],
+      "text": "閉炉",
+      "confidence": 0.737,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0007",
+      "ocr_id": 7,
+      "bbox": [
+        [
+          1312,
+          1037
+        ],
+        [
+          1312,
+          1403
+        ],
+        [
+          1452,
+          1037
+        ],
+        [
+          1452,
+          1403
+        ]
+      ],
+      "text": "花朝",
+      "confidence": 0.475,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0008",
+      "ocr_id": 6,
+      "bbox": [
+        [
+          1317,
+          515
+        ],
+        [
+          1317,
+          753
+        ],
+        [
+          1428,
+          515
+        ],
+        [
+          1428,
+          753
+        ]
+      ],
+      "text": "二日",
+      "confidence": 0.451,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0009",
+      "ocr_id": 8,
+      "bbox": [
+        [
+          1145,
+          518
+        ],
+        [
+          1145,
+          829
+        ],
+        [
+          1259,
+          518
+        ],
+        [
+          1259,
+          829
+        ]
+      ],
+      "text": "十五月",
+      "confidence": 0.728,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0010",
+      "ocr_id": 9,
+      "bbox": [
+        [
+          968,
+          680
+        ],
+        [
+          968,
+          1170
+        ],
+        [
+          1109,
+          680
+        ],
+        [
+          1109,
+          1170
+        ]
+      ],
+      "text": "淀船楽会",
+      "confidence": 0.816,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0011",
+      "ocr_id": 10,
+      "bbox": [
+        [
+          791,
+          509
+        ],
+        [
+          791,
+          849
+        ],
+        [
+          924,
+          509
+        ],
+        [
+          924,
+          849
+        ]
+      ],
+      "text": "廿八日",
+      "confidence": 0.772,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0012",
+      "ocr_id": 11,
+      "bbox": [
+        [
+          593,
+          679
+        ],
+        [
+          593,
+          2638
+        ],
+        [
+          768,
+          679
+        ],
+        [
+          768,
+          2638
+        ]
+      ],
+      "text": "一利休居士正忌天正十九辛卯年今月",
+      "confidence": 0.85,
+      "vertical": true,
+      "type": "body"
+    }
+  ],
+  "raw_text": "上元\n十五日上元\n解脱\n解脱\n二月朔日\n閉炉\n花朝\n二日\n十五月\n淀船楽会\n廿八日\n一利休居士正忌天正十九辛卯年今月"
+}

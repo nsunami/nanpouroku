@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>校正 — 南方録 第一冊 {{ page_id }}</title>
+<style>
+  :root {
+    --paper: #f7f2e8;
+    --paper-2: #fffdf8;
+    --ink: #1f1b16;
+    --muted: #6f6252;
+    --line: #ded2bd;
+    --accent: #8b3a2e;
+    --green: #2f6b4f;
+    --amber: #8a5a12;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: system-ui, -apple-system, "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif; font-size: 14px; }
+  a { color: var(--accent); }
+  header.editor-header {
+    position: sticky; top: 0; z-index: 20;
+    display: flex; flex-wrap: wrap; align-items: center; gap: .8rem;
+    padding: .7rem 1rem;
+    background: rgba(247,242,232,.96);
+    border-bottom: 1px solid var(--line);
+    backdrop-filter: blur(8px);
+  }
+  .editor-header h1 { margin: 0; font-size: 1rem; font-weight: 600; }
+  .editor-header .meta { color: var(--muted); font-size: .75rem; }
+  .editor-header .spacer { flex: 1; }
+  .editor-header select, .editor-header button, .editor-header a.button {
+    padding: .35rem .55rem; border: 1px solid var(--line); border-radius: 3px;
+    background: var(--paper-2); color: var(--ink); font: inherit; cursor: pointer;
+  }
+  .editor-header button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .editor-header .save-status { color: var(--muted); font-size: .75rem; min-width: 10rem; text-align: right; }
+  main.editor {
+    display: grid;
+    grid-template-columns: minmax(320px, 46%) minmax(360px, 54%);
+    gap: 1rem;
+    padding: 1rem;
+    align-items: start;
+  }
+  .image-panel { position: sticky; top: 4rem; }
+  .image-wrap { position: relative; border: 1px solid var(--line); background: #e8dfd0; }
+  .image-wrap img { display: block; width: 100%; height: auto; }
+  .bbox-layer { position: absolute; inset: 0; pointer-events: none; }
+  .bbox { position: absolute; border: 1px solid transparent; border-radius: 2px; }
+  .bbox.is-active { background: rgba(139,58,46,.20); border-color: rgba(139,58,46,.8); }
+  .image-panel .preview { margin-top: .8rem; border: 1px solid var(--line); background: var(--paper-2); padding: .6rem; }
+  .image-panel .preview summary { cursor: pointer; color: var(--muted); font-size: .75rem; }
+  .preview-text {
+    writing-mode: vertical-rl; text-orientation: mixed;
+    min-height: 220px; height: 260px; overflow-x: auto;
+    font-family: "Hiragino Mincho ProN", "Yu Mincho", serif;
+    font-size: 1rem; line-height: 1.9;
+  }
+  .preview-text p { margin: 0 0 0 .1rem; white-space: nowrap; }
+  .editor-panel { min-width: 0; }
+  .page-tools { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-bottom: .8rem; }
+  .page-tools textarea { width: 100%; min-height: 3rem; }
+  .edit-row {
+    border: 1px solid var(--line);
+    background: var(--paper-2);
+    padding: .55rem .65rem;
+    margin-bottom: .55rem;
+  }
+  .edit-row.is-deleted { opacity: .42; }
+  .edit-row.is-active { border-color: var(--accent); box-shadow: 0 0 0 1px rgba(139,58,46,.2); }
+  .edit-row__head { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin-bottom: .35rem; }
+  .line-id { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .72rem; color: var(--muted); }
+  .conf { font-size: .7rem; padding: .1rem .3rem; border-radius: 2px; background: #e9f2ec; color: var(--green); }
+  .conf.low { background: #fbf0dc; color: var(--amber); }
+  .edit-row select { padding: .18rem .3rem; border: 1px solid var(--line); background: var(--paper); font: inherit; font-size: .75rem; }
+  .edit-row button { padding: .15rem .4rem; border: 1px solid var(--line); background: var(--paper); font: inherit; font-size: .72rem; cursor: pointer; }
+  .edit-row textarea {
+    width: 100%; min-height: 2.6rem; padding: .4rem .5rem;
+    border: 1px solid var(--line); background: #fff;
+    font-family: "Hiragino Mincho ProN", "Yu Mincho", serif;
+    font-size: 1rem; line-height: 1.7; resize: vertical;
+  }
+  .edit-row input[type="text"] {
+    width: 100%; margin-top: .35rem; padding: .3rem .5rem;
+    border: 1px solid var(--line); background: #fff; font: inherit; font-size: .8rem;
+  }
+  .edit-row details { margin-top: .25rem; color: var(--muted); font-size: .75rem; }
+  .edit-row pre { white-space: pre-wrap; margin: .2rem 0 0; font-family: inherit; }
+  .error { padding: 1rem; border: 1px solid #d9a3a3; background: #fbeeee; color: #8b2e2e; }
+  @media (max-width: 860px) {
+    main.editor { grid-template-columns: 1fr; }
+    .image-panel { position: static; }
+  }
+</style>
+</head>
+<body>
+<header class="editor-header">
+  <h1>{{ volume.title }} {{ page_id }}</h1>
+  <span class="meta">{{ page.spread }}丁 {{ "右" if page.side == "right" else "左" }}</span>
+  <label>状態
+    <select id="status">
+      <option value="ocr">OCR未校正</option>
+      <option value="review">要確認</option>
+      <option value="proofread">校正済</option>
+    </select>
+  </label>
+  <button class="primary" id="save">保存</button>
+  <span class="save-status" id="save-status"></span>
+  <span class="spacer"></span>
+  <a class="button" href="{{ site_url }}" target="_blank" rel="noopener">サイトで見る</a>
+  <a class="button" href="/edit-translation/{{ volume.id }}/{{ page_id }}">現代語訳</a>
+  <a class="button" href="/">ページ一覧</a>
+</header>
+
+<main class="editor" data-api="/api/page/{{ volume.id }}/{{ page_id }}">
+  <section class="image-panel">
+    <div class="image-wrap">
+      <img id="page-image" alt="{{ page_id }} の原本画像">
+      <div class="bbox-layer" id="bbox-layer"></div>
+    </div>
+    <details class="preview">
+      <summary>縦書きプレビュー</summary>
+      <div class="preview-text" id="preview"></div>
+    </details>
+  </section>
+
+  <section class="editor-panel">
+    <div class="page-tools">
+      <label>ページ注記
+        <textarea id="page-note" rows="2" placeholder="このページ全体に関する注記"></textarea>
+      </label>
+    </div>
+    <div id="lines"></div>
+  </section>
+</main>
+
+<script>
+(() => {
+  const root = document.querySelector("main.editor");
+  const apiUrl = root.dataset.api;
+  const image = document.getElementById("page-image");
+  const bboxLayer = document.getElementById("bbox-layer");
+  const linesEl = document.getElementById("lines");
+  const previewEl = document.getElementById("preview");
+  const statusEl = document.getElementById("status");
+  const pageNoteEl = document.getElementById("page-note");
+  const saveStatus = document.getElementById("save-status");
+  const saveButton = document.getElementById("save");
+
+  let data = null;
+  let dirty = false;
+  let activeId = null;
+  let saveTimer = null;
+
+  const TYPE_OPTIONS = [
+    ["body", "本文"],
+    ["heading", "見出し"],
+    ["gloss", "割注・傍記"],
+    ["marginalia", "旁注"],
+    ["seal", "印・その他"],
+  ];
+
+  function escapeHtml(value) {
+    return String(value ?? "").replace(/[&<>"']/g, (char) => {
+      switch (char) {
+        case "&": return "&amp;";
+        case "<": return "&lt;";
+        case ">": return "&gt;";
+        case '"': return "&quot;";
+        default: return "&#39;";
+      }
+    });
+  }
+
+  function bboxStyle(bbox, width, height) {
+    if (!bbox || !bbox.length) return "";
+    const xs = bbox.map((point) => point[0]);
+    const ys = bbox.map((point) => point[1]);
+    const left = (Math.min(...xs) / width) * 100;
+    const top = (Math.min(...ys) / height) * 100;
+    const w = ((Math.max(...xs) - Math.min(...xs)) / width) * 100;
+    const h = ((Math.max(...ys) - Math.min(...ys)) / height) * 100;
+    return `left:${left.toFixed(3)}%;top:${top.toFixed(3)}%;width:${w.toFixed(3)}%;height:${h.toFixed(3)}%`;
+  }
+
+  function setActive(id) {
+    if (activeId === id) return;
+    document.querySelectorAll(".edit-row.is-active").forEach((row) => row.classList.remove("is-active"));
+    document.querySelectorAll(".bbox.is-active").forEach((box) => box.classList.remove("is-active"));
+    activeId = id;
+    if (!id) return;
+    const row = document.querySelector(`.edit-row[data-id="${CSS.escape(id)}"]`);
+    if (row) row.classList.add("is-active");
+    const box = document.querySelector(`.bbox[data-line-id="${CSS.escape(id)}"]`);
+    if (box) box.classList.add("is-active");
+  }
+
+  function renderImage() {
+    image.src = data.image_url;
+    const width = data.page.width;
+    const height = data.page.height;
+    bboxLayer.innerHTML = data.lines
+      .filter((line) => line.bbox && !line.deleted)
+      .map((line) => `<span class="bbox" data-line-id="${escapeHtml(line.id)}" style="${bboxStyle(line.bbox, width, height)}"></span>`)
+      .join("");
+  }
+
+  function renderLines() {
+    linesEl.innerHTML = data.lines
+      .map((line) => {
+        const confidence = line.confidence == null ? "—" : Number(line.confidence).toFixed(2);
+        const low = line.confidence != null && line.confidence < 0.5;
+        const options = TYPE_OPTIONS.map(
+          ([value, label]) => `<option value="${value}"${line.type === value ? " selected" : ""}>${label}</option>`
+        ).join("");
+        return `
+          <div class="edit-row${line.deleted ? " is-deleted" : ""}" data-id="${escapeHtml(line.id)}">
+            <div class="edit-row__head">
+              <span class="line-id">${escapeHtml(line.id)}</span>
+              <span class="conf${low ? " low" : ""}">${confidence}</span>
+              <select data-field="type">${options}</select>
+              <button type="button" data-action="merge">次行と結合</button>
+              <button type="button" data-action="toggle-delete">${line.deleted ? "復元" : "削除"}</button>
+            </div>
+            <textarea data-field="text" rows="2">${escapeHtml(line.text)}</textarea>
+            <input type="text" data-field="note" value="${escapeHtml(line.note)}" placeholder="注記（任意）">
+            ${line.ocr_text && line.ocr_text !== line.text ? `<details><summary>OCR原文</summary><pre>${escapeHtml(line.ocr_text)}</pre></details>` : ""}
+          </div>`;
+      })
+      .join("");
+    renderImage();
+    renderPreview();
+    saveStatus.textContent = dirty ? "未保存の変更があります" : "";
+  }
+
+  function renderPreview() {
+    previewEl.innerHTML = data.lines
+      .filter((line) => !line.deleted)
+      .map((line) => `<p>${escapeHtml(line.text)}</p>`)
+      .join("");
+  }
+
+  function markDirty() {
+    dirty = true;
+    saveStatus.textContent = "未保存の変更があります";
+  }
+
+  function lineById(id) {
+    return data.lines.find((line) => line.id === id);
+  }
+
+  linesEl.addEventListener("input", (event) => {
+    const row = event.target.closest(".edit-row");
+    if (!row) return;
+    const line = lineById(row.dataset.id);
+    if (!line) return;
+    const field = event.target.dataset.field;
+    if (!field) return;
+    line[field] = event.target.value;
+    markDirty();
+    renderPreview();
+  });
+
+  linesEl.addEventListener("change", (event) => {
+    const row = event.target.closest(".edit-row");
+    if (!row) return;
+    const line = lineById(row.dataset.id);
+    if (!line) return;
+    const field = event.target.dataset.field;
+    if (!field) return;
+    line[field] = event.target.value;
+    markDirty();
+  });
+
+  linesEl.addEventListener("click", (event) => {
+    const button = event.target.closest("button[data-action]");
+    if (!button) return;
+    const row = button.closest(".edit-row");
+    const line = lineById(row.dataset.id);
+    if (!line) return;
+
+    if (button.dataset.action === "toggle-delete") {
+      line.deleted = !line.deleted;
+      markDirty();
+      renderLines();
+      return;
+    }
+
+    if (button.dataset.action === "merge") {
+      const index = data.lines.indexOf(line);
+      const next = data.lines[index + 1];
+      if (!next) return;
+      line.text = `${line.text}${next.text}`;
+      next.deleted = true;
+      markDirty();
+      renderLines();
+    }
+  });
+
+  linesEl.addEventListener("mouseover", (event) => {
+    const row = event.target.closest(".edit-row");
+    if (row) setActive(row.dataset.id);
+  });
+  linesEl.addEventListener("mouseleave", () => setActive(null));
+  linesEl.addEventListener("focusin", (event) => {
+    const row = event.target.closest(".edit-row");
+    if (row) setActive(row.dataset.id);
+  });
+  linesEl.addEventListener("focusout", () => setActive(null));
+
+  statusEl.addEventListener("change", () => {
+    data.status = statusEl.value;
+    markDirty();
+  });
+  pageNoteEl.addEventListener("input", () => {
+    data.page_note = pageNoteEl.value;
+    markDirty();
+  });
+
+  async function save() {
+    saveButton.disabled = true;
+    saveStatus.textContent = "保存中…";
+    try {
+      const response = await fetch(apiUrl, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          status: data.status,
+          page_note: data.page_note,
+          lines: data.lines,
+        }),
+      });
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      const result = await response.json();
+      dirty = false;
+      saveStatus.textContent = `保存しました ${new Date(result.updated_at).toLocaleTimeString("ja-JP")}`;
+      clearTimeout(saveTimer);
+      saveTimer = setTimeout(() => {
+        if (!dirty) saveStatus.textContent = "";
+      }, 4000);
+    } catch (error) {
+      console.error(error);
+      saveStatus.textContent = "保存に失敗しました";
+    } finally {
+      saveButton.disabled = false;
+    }
+  }
+
+  saveButton.addEventListener("click", save);
+  document.addEventListener("keydown", (event) => {
+    if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "s") {
+      event.preventDefault();
+      save();
+    }
+  });
+  window.addEventListener("beforeunload", (event) => {
+    if (!dirty) return;
+    event.preventDefault();
+    event.returnValue = "";
+  });
+
+  fetch(apiUrl)
+    .then((response) => {
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      return response.json();
+    })
+    .then((payload) => {
+      data = payload;
+      statusEl.value = data.status;
+      pageNoteEl.value = data.page_note;
+      renderLines();
+      if (!data.has_ocr) {
+        saveStatus.textContent = "このページにはOCRがありません";
+      }
+    })
+    .catch((error) => {
+      console.error(error);
+      linesEl.innerHTML = `<p class="error">ページデータを読み込めませんでした：${escapeHtml(error.message)}</p>`;
+    });
+})();
+</script>
+</body>
+</html>

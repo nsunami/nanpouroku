@@ -1,0 +1,131 @@
+{% extends "base.html" %}
+
+{% block title %}{{ page.title }} — 南方録 全文{% endblock %}
+{% block description %}{{ page.label }}の高精細画像とOCR本文。{{ page.status_label }}。{% endblock %}
+
+{% block head %}
+<script>
+  if (new URLSearchParams(location.search).get('view') === 'horizontal') {
+    document.documentElement.classList.add('is-horizontal');
+  }
+</script>
+{% endblock %}
+
+{% block content %}
+<article class="reader"
+         data-page-id="{{ page.page_id }}"
+         data-prev="{{ page.prev_url }}"
+         data-next="{{ page.next_url }}">
+  <header class="reader-header">
+    <div>
+      <p class="breadcrumb">
+        <a href="{{ url('/volumes/') }}">冊子一覧</a> /
+        <a href="{{ volume_url }}">{{ volume.title }}</a> /
+        {{ page.slug }}
+      </p>
+      <h1>{{ page.label }}</h1>
+      <p class="meta">第{{ page.spread }}丁 {{ page.side_label }} · {{ page.status_label }} · 平均信頼度 {{ '%.2f'|format(page.avg_confidence) }}</p>
+    </div>
+    <span class="status status--{{ page.status }}">{{ page.status_label }}</span>
+  </header>
+
+  {% if page.translation_url %}
+  <p class="translation-link">
+    <a href="{{ page.translation_url }}">このページの現代語訳を読む →</a>
+    <span class="badge badge--translation">{{ page.translation_status_label }}</span>
+  </p>
+  {% endif %}
+
+  <div class="reader-grid">
+    <section class="facsimile-panel" aria-label="原本画像">
+      <div class="reader-toolbar" role="toolbar" aria-label="画像操作">
+        <button type="button" data-action="zoom-out" aria-label="縮小">−</button>
+        <span class="zoom-label" data-zoom-label>100%</span>
+        <button type="button" data-action="zoom-in" aria-label="拡大">＋</button>
+        <button type="button" data-action="zoom-reset">リセット</button>
+        <button type="button" data-action="fullscreen">全画面</button>
+        <button type="button" data-action="toggle-view" data-view-label>横書き</button>
+      </div>
+
+      <div class="facsimile-viewport">
+        <div class="zoom-layer">
+          <img src="{{ page.image['1600'] }}"
+               srcset="{{ page.srcset }}"
+               sizes="(max-width: 860px) 100vw, 55vw"
+               width="{{ page.width }}" height="{{ page.height }}"
+               alt="{{ page.label }} の原本画像">
+          <div class="bbox-layer" aria-hidden="true">
+            {% for line in page.lines if line.bbox_style %}
+            <span class="bbox" data-line-id="{{ line.id }}" style="{{ line.bbox_style }}"></span>
+            {% endfor %}
+          </div>
+        </div>
+      </div>
+      <p class="image-note">画像：国立公文書館デジタルアーカイブ（PD）</p>
+    </section>
+
+    <section class="text-panel" aria-label="本文">
+      <div class="text-panel__head">
+        <h2>本文</h2>
+        <p class="meta">行に触れると、画像上の対応位置が強調されます。</p>
+      </div>
+
+      {% if page.missing_ocr %}
+      <p class="notice notice--warn">このページのOCRはまだありません。</p>
+      {% else %}
+      <div class="text-body" lang="ja">
+        {% for line in page.lines %}
+        <p class="line line--{{ line.type }}{% if line.low_confidence %} is-low-confidence{% endif %}"
+           id="{{ line.id }}"
+           data-line-id="{{ line.id }}"
+           data-confidence="{{ line.confidence if line.confidence is not none else '' }}"
+           tabindex="0"
+           {% if line.note %}title="{{ line.note }}"{% endif %}>{{ line.text }}</p>
+        {% endfor %}
+      </div>
+      {% endif %}
+
+      {% if page.page_note %}
+      <aside class="page-note">
+        <h3>校訂メモ</h3>
+        <p>{{ page.page_note }}</p>
+      </aside>
+      {% endif %}
+
+      {% set notes = page.lines | selectattr('note') | list %}
+      {% if notes %}
+      <aside class="line-notes">
+        <h3>行注記</h3>
+        <ul>
+          {% for line in notes %}
+          <li><span class="line-id">{{ line.id }}</span> {{ line.note }}</li>
+          {% endfor %}
+        </ul>
+      </aside>
+      {% endif %}
+
+      <p class="legend">
+        <span class="legend__low">淡色</span>はOCR信頼度の低い行です。
+        原文の表記を尊重し、確定できない文字は校正時に <code>□</code> や <code>（？）</code> で示します。
+      </p>
+    </section>
+  </div>
+
+  <nav class="page-nav" aria-label="ページ移動">
+    <a class="page-nav__link" href="{{ page.prev_url }}">
+      <span class="page-nav__dir">← 前</span>
+      <span>{{ page.prev_label }}</span>
+    </a>
+    <a class="page-nav__link page-nav__link--center" href="{{ volume_url }}">目次</a>
+    <a class="page-nav__link page-nav__link--right" href="{{ page.next_url }}">
+      <span class="page-nav__dir">次 →</span>
+      <span>{{ page.next_label }}</span>
+    </a>
+  </nav>
+  <p class="keyboard-hint">← 次のページ / → 前のページ / V 縦横切替 / F 全画面</p>
+</article>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url('/static/reader.js') }}" defer></script>
+{% endblock %}

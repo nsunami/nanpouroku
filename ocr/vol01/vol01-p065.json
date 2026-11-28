@@ -1,0 +1,270 @@
+{
+  "page_id": "vol01-p065",
+  "volume": "vol01",
+  "spread": 33,
+  "side": "right",
+  "source": {
+    "archive": "国立公文書館デジタルアーカイブ",
+    "item_id": "4350741",
+    "canvas_id": "C102559308000",
+    "canvas_index": 33,
+    "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C102559308000/iiif/M2018052914124843446_0033.jp2/pct:50,0,50,100/3000,/0/native.jpg",
+    "license": "PD"
+  },
+  "engine": {
+    "name": "NDL古典籍OCR-Lite",
+    "version": "39e076f3807840e44256eb8d0796301192a15b73",
+    "license": "CC BY 4.0"
+  },
+  "image": {
+    "width": 2305,
+    "height": 3000
+  },
+  "preprocessing": {
+    "stamp_mask": {
+      "sides": [
+        "right"
+      ],
+      "x_min": 0.8,
+      "y_min": 0.93
+    },
+    "discarded_lines": 0
+  },
+  "lines": [
+    {
+      "id": "l0001",
+      "ocr_id": 0,
+      "bbox": [
+        [
+          1417,
+          698
+        ],
+        [
+          1417,
+          2159
+        ],
+        [
+          1554,
+          698
+        ],
+        [
+          1554,
+          2159
+        ]
+      ],
+      "text": "井草水ノコト濡釜ノ下",
+      "confidence": 0.594,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0002",
+      "ocr_id": 1,
+      "bbox": [
+        [
+          1256,
+          696
+        ],
+        [
+          1256,
+          2046
+        ],
+        [
+          1388,
+          696
+        ],
+        [
+          1388,
+          2046
+        ]
+      ],
+      "text": "草庵力へ戸并障子等口伝",
+      "confidence": 0.824,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0003",
+      "ocr_id": 2,
+      "bbox": [
+        [
+          1045,
+          671
+        ],
+        [
+          1045,
+          2542
+        ],
+        [
+          1223,
+          671
+        ],
+        [
+          1223,
+          2542
+        ]
+      ],
+      "text": "水ウチヤウノコト迎ノ平灯篭ノ下",
+      "confidence": 0.82,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0004",
+      "ocr_id": 3,
+      "bbox": [
+        [
+          898,
+          685
+        ],
+        [
+          898,
+          1900
+        ],
+        [
+          1037,
+          685
+        ],
+        [
+          1037,
+          1900
+        ]
+      ],
+      "text": "座中アントウ残影ノコト",
+      "confidence": 0.793,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0005",
+      "ocr_id": 4,
+      "bbox": [
+        [
+          738,
+          682
+        ],
+        [
+          738,
+          1867
+        ],
+        [
+          876,
+          682
+        ],
+        [
+          876,
+          1867
+        ]
+      ],
+      "text": "初座配合等心用に",
+      "confidence": 0.806,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0006",
+      "ocr_id": 5,
+      "bbox": [
+        [
+          568,
+          689
+        ],
+        [
+          568,
+          2164
+        ],
+        [
+          693,
+          689
+        ],
+        [
+          693,
+          2164
+        ]
+      ],
+      "text": "香炉出スコト時宜ニヨルヘキア",
+      "confidence": 0.859,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0007",
+      "ocr_id": 6,
+      "bbox": [
+        [
+          376,
+          673
+        ],
+        [
+          376,
+          2384
+        ],
+        [
+          508,
+          673
+        ],
+        [
+          508,
+          2384
+        ]
+      ],
+      "text": "詩哥等ノコト底取大ボウロク等",
+      "confidence": 0.842,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0008",
+      "ocr_id": 7,
+      "bbox": [
+        [
+          214,
+          673
+        ],
+        [
+          214,
+          2081
+        ],
+        [
+          355,
+          673
+        ],
+        [
+          355,
+          2081
+        ]
+      ],
+      "text": "此外暁来口伝たゝマヽニ略",
+      "confidence": 0.854,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0009",
+      "ocr_id": 8,
+      "bbox": [
+        [
+          40,
+          671
+        ],
+        [
+          40,
+          995
+        ],
+        [
+          166,
+          671
+        ],
+        [
+          166,
+          995
+        ]
+      ],
+      "text": "朝会",
+      "confidence": 0.806,
+      "vertical": true,
+      "type": "body"
+    }
+  ],
+  "raw_text": "井草水ノコト濡釜ノ下\n草庵力へ戸并障子等口伝\n水ウチヤウノコト迎ノ平灯篭ノ下\n座中アントウ残影ノコト\n初座配合等心用に\n香炉出スコト時宜ニヨルヘキア\n詩哥等ノコト底取大ボウロク等\n此外暁来口伝たゝマヽニ略\n朝会"
+}

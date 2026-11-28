@@ -1,0 +1,10 @@
+.git
+.gitignore
+dist
+images
+ocr
+text
+vendor
+__pycache__
+*.pyc
+.DS_Store

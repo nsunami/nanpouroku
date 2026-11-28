@@ -1,0 +1,270 @@
+{
+  "page_id": "vol01-p090",
+  "volume": "vol01",
+  "spread": 45,
+  "side": "left",
+  "source": {
+    "archive": "国立公文書館デジタルアーカイブ",
+    "item_id": "4350741",
+    "canvas_id": "C102559309200",
+    "canvas_index": 45,
+    "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C102559309200/iiif/M2018052914124843446_0045.jp2/pct:0,0,50,100/3000,/0/native.jpg",
+    "license": "PD"
+  },
+  "engine": {
+    "name": "NDL古典籍OCR-Lite",
+    "version": "39e076f3807840e44256eb8d0796301192a15b73",
+    "license": "CC BY 4.0"
+  },
+  "image": {
+    "width": 2305,
+    "height": 3000
+  },
+  "preprocessing": {
+    "stamp_mask": {
+      "sides": [
+        "right"
+      ],
+      "x_min": 0.8,
+      "y_min": 0.93
+    },
+    "discarded_lines": 0
+  },
+  "lines": [
+    {
+      "id": "l0001",
+      "ocr_id": 0,
+      "bbox": [
+        [
+          2022,
+          450
+        ],
+        [
+          2022,
+          857
+        ],
+        [
+          2173,
+          450
+        ],
+        [
+          2173,
+          857
+        ]
+      ],
+      "text": "春春春",
+      "confidence": 0.611,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0002",
+      "ocr_id": 1,
+      "bbox": [
+        [
+          1840,
+          483
+        ],
+        [
+          1840,
+          1350
+        ],
+        [
+          1972,
+          483
+        ],
+        [
+          1972,
+          1350
+        ]
+      ],
+      "text": "四月朔吏衣",
+      "confidence": 0.687,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0003",
+      "ocr_id": 2,
+      "bbox": [
+        [
+          1672,
+          498
+        ],
+        [
+          1672,
+          723
+        ],
+        [
+          1799,
+          498
+        ],
+        [
+          1799,
+          723
+        ]
+      ],
+      "text": "八日",
+      "confidence": 0.495,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0004",
+      "ocr_id": 3,
+      "bbox": [
+        [
+          1487,
+          622
+        ],
+        [
+          1487,
+          1596
+        ],
+        [
+          1624,
+          622
+        ],
+        [
+          1624,
+          1596
+        ]
+      ],
+      "text": "潅仏華堂",
+      "confidence": 0.56,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0005",
+      "ocr_id": 4,
+      "bbox": [
+        [
+          1317,
+          474
+        ],
+        [
+          1317,
+          814
+        ],
+        [
+          1435,
+          474
+        ],
+        [
+          1435,
+          814
+        ]
+      ],
+      "text": "十五日",
+      "confidence": 0.713,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0006",
+      "ocr_id": 5,
+      "bbox": [
+        [
+          1136,
+          650
+        ],
+        [
+          1136,
+          1532
+        ],
+        [
+          1280,
+          650
+        ],
+        [
+          1280,
+          1532
+        ]
+      ],
+      "text": "結夏夏松",
+      "confidence": 0.598,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0007",
+      "ocr_id": 6,
+      "bbox": [
+        [
+          967,
+          483
+        ],
+        [
+          967,
+          1581
+        ],
+        [
+          1106,
+          483
+        ],
+        [
+          1106,
+          1581
+        ]
+      ],
+      "text": "五月五日鶴午",
+      "confidence": 0.747,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0008",
+      "ocr_id": 7,
+      "bbox": [
+        [
+          791,
+          679
+        ],
+        [
+          791,
+          841
+        ],
+        [
+          930,
+          679
+        ],
+        [
+          930,
+          841
+        ]
+      ],
+      "text": "粽",
+      "confidence": 0.683,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0009",
+      "ocr_id": 8,
+      "bbox": [
+        [
+          628,
+          674
+        ],
+        [
+          628,
+          1094
+        ],
+        [
+          748,
+          674
+        ],
+        [
+          748,
+          1094
+        ]
+      ],
+      "text": "闘草",
+      "confidence": 0.662,
+      "vertical": true,
+      "type": "body"
+    }
+  ],
+  "raw_text": "春春春\n四月朔吏衣\n八日\n潅仏華堂\n十五日\n結夏夏松\n五月五日鶴午\n粽\n闘草"
+}

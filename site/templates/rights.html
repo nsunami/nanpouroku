@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+
+{% block title %}利用と出典 — 南方録 全文{% endblock %}
+
+{% block content %}
+<header class="page-heading">
+  <p class="kicker">Rights</p>
+  <h1>利用と出典</h1>
+</header>
+<div class="prose prose--wide">
+  {{ rights_html|safe }}
+</div>
+{% endblock %}

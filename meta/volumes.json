@@ -1,0 +1,115 @@
+{
+  "volumes": [
+    {
+      "id": "vol01",
+      "label": "第一冊",
+      "title": "南方録 一",
+      "item_id": "4350741",
+      "manifest": "https://www.digital.archives.go.jp/api/iiif/4350741/manifest.json",
+      "item_url": "https://www.digital.archives.go.jp/item/4350741",
+      "spreads": 56,
+      "pages": 112,
+      "chapters": [],
+      "pilot": true
+    },
+    {
+      "id": "vol02",
+      "label": "第二冊",
+      "title": "南方録 二",
+      "item_id": "4350742",
+      "manifest": "https://www.digital.archives.go.jp/api/iiif/4350742/manifest.json",
+      "item_url": "https://www.digital.archives.go.jp/item/4350742",
+      "spreads": 64,
+      "pages": 128,
+      "chapters": []
+    },
+    {
+      "id": "vol03",
+      "label": "第三冊",
+      "title": "南方録 三",
+      "item_id": "4350743",
+      "manifest": "https://www.digital.archives.go.jp/api/iiif/4350743/manifest.json",
+      "item_url": "https://www.digital.archives.go.jp/item/4350743",
+      "spreads": 79,
+      "pages": 158,
+      "chapters": []
+    },
+    {
+      "id": "vol04",
+      "label": "第四冊",
+      "title": "南方録 四",
+      "item_id": "4351520",
+      "manifest": "https://www.digital.archives.go.jp/api/iiif/4351520/manifest.json",
+      "item_url": "https://www.digital.archives.go.jp/item/4351520",
+      "spreads": 40,
+      "pages": 80,
+      "chapters": []
+    },
+    {
+      "id": "vol05",
+      "label": "第五冊",
+      "title": "南方録 五",
+      "item_id": "4351521",
+      "manifest": "https://www.digital.archives.go.jp/api/iiif/4351521/manifest.json",
+      "item_url": "https://www.digital.archives.go.jp/item/4351521",
+      "spreads": 79,
+      "pages": 158,
+      "chapters": []
+    },
+    {
+      "id": "vol06",
+      "label": "第六冊",
+      "title": "南方録 六",
+      "item_id": "4351522",
+      "manifest": "https://www.digital.archives.go.jp/api/iiif/4351522/manifest.json",
+      "item_url": "https://www.digital.archives.go.jp/item/4351522",
+      "spreads": 59,
+      "pages": 118,
+      "chapters": []
+    },
+    {
+      "id": "vol07",
+      "label": "第七冊",
+      "title": "南方録 七",
+      "item_id": "4351523",
+      "manifest": "https://www.digital.archives.go.jp/api/iiif/4351523/manifest.json",
+      "item_url": "https://www.digital.archives.go.jp/item/4351523",
+      "spreads": 57,
+      "pages": 114,
+      "chapters": []
+    },
+    {
+      "id": "vol08",
+      "label": "第八冊",
+      "title": "南方録 八",
+      "item_id": "4351524",
+      "manifest": "https://www.digital.archives.go.jp/api/iiif/4351524/manifest.json",
+      "item_url": "https://www.digital.archives.go.jp/item/4351524",
+      "spreads": 27,
+      "pages": 54,
+      "chapters": []
+    },
+    {
+      "id": "vol09",
+      "label": "第九冊",
+      "title": "南方録 九",
+      "item_id": "4351525",
+      "manifest": "https://www.digital.archives.go.jp/api/iiif/4351525/manifest.json",
+      "item_url": "https://www.digital.archives.go.jp/item/4351525",
+      "spreads": 41,
+      "pages": 82,
+      "chapters": []
+    },
+    {
+      "id": "vol10",
+      "label": "第十冊",
+      "title": "南方録 十",
+      "item_id": "4351526",
+      "manifest": "https://www.digital.archives.go.jp/api/iiif/4351526/manifest.json",
+      "item_url": "https://www.digital.archives.go.jp/item/4351526",
+      "spreads": 35,
+      "pages": 70,
+      "chapters": []
+    }
+  ]
+}

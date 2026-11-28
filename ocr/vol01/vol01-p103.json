@@ -1,0 +1,270 @@
+{
+  "page_id": "vol01-p103",
+  "volume": "vol01",
+  "spread": 52,
+  "side": "right",
+  "source": {
+    "archive": "国立公文書館デジタルアーカイブ",
+    "item_id": "4350741",
+    "canvas_id": "C102559309900",
+    "canvas_index": 52,
+    "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C102559309900/iiif/M2018052914124843446_0052.jp2/pct:50,0,50,100/3000,/0/native.jpg",
+    "license": "PD"
+  },
+  "engine": {
+    "name": "NDL古典籍OCR-Lite",
+    "version": "39e076f3807840e44256eb8d0796301192a15b73",
+    "license": "CC BY 4.0"
+  },
+  "image": {
+    "width": 2305,
+    "height": 3000
+  },
+  "preprocessing": {
+    "stamp_mask": {
+      "sides": [
+        "right"
+      ],
+      "x_min": 0.8,
+      "y_min": 0.93
+    },
+    "discarded_lines": 0
+  },
+  "lines": [
+    {
+      "id": "l0001",
+      "ocr_id": 0,
+      "bbox": [
+        [
+          1449,
+          491
+        ],
+        [
+          1449,
+          992
+        ],
+        [
+          1603,
+          491
+        ],
+        [
+          1603,
+          992
+        ]
+      ],
+      "text": "重茶碗",
+      "confidence": 0.768,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0002",
+      "ocr_id": 1,
+      "bbox": [
+        [
+          1288,
+          484
+        ],
+        [
+          1288,
+          1126
+        ],
+        [
+          1423,
+          484
+        ],
+        [
+          1423,
+          1126
+        ]
+      ],
+      "text": "名物香炉",
+      "confidence": 0.65,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0003",
+      "ocr_id": 2,
+      "bbox": [
+        [
+          1103,
+          490
+        ],
+        [
+          1103,
+          1125
+        ],
+        [
+          1247,
+          490
+        ],
+        [
+          1247,
+          1125
+        ]
+      ],
+      "text": "尺長乱飾",
+      "confidence": 0.608,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0004",
+      "ocr_id": 3,
+      "bbox": [
+        [
+          951,
+          476
+        ],
+        [
+          951,
+          1144
+        ],
+        [
+          1089,
+          476
+        ],
+        [
+          1089,
+          1144
+        ]
+      ],
+      "text": "大丸盆ノ乱",
+      "confidence": 0.546,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0005",
+      "ocr_id": 4,
+      "bbox": [
+        [
+          754,
+          501
+        ],
+        [
+          754,
+          1108
+        ],
+        [
+          894,
+          501
+        ],
+        [
+          894,
+          1108
+        ]
+      ],
+      "text": "一棚構台子",
+      "confidence": 0.562,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0006",
+      "ocr_id": 5,
+      "bbox": [
+        [
+          601,
+          502
+        ],
+        [
+          601,
+          973
+        ],
+        [
+          724,
+          502
+        ],
+        [
+          724,
+          973
+        ]
+      ],
+      "text": "大戸ノ運",
+      "confidence": 0.569,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0007",
+      "ocr_id": 6,
+      "bbox": [
+        [
+          414,
+          500
+        ],
+        [
+          414,
+          1083
+        ],
+        [
+          542,
+          500
+        ],
+        [
+          542,
+          1083
+        ]
+      ],
+      "text": "台子所図",
+      "confidence": 0.646,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0008",
+      "ocr_id": 7,
+      "bbox": [
+        [
+          247,
+          497
+        ],
+        [
+          247,
+          2182
+        ],
+        [
+          400,
+          497
+        ],
+        [
+          400,
+          2182
+        ]
+      ],
+      "text": "大台子小台子寸方規矩等本式",
+      "confidence": 0.882,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0009",
+      "ocr_id": 8,
+      "bbox": [
+        [
+          56,
+          494
+        ],
+        [
+          56,
+          998
+        ],
+        [
+          186,
+          494
+        ],
+        [
+          186,
+          998
+        ]
+      ],
+      "text": "中央卓",
+      "confidence": 0.667,
+      "vertical": true,
+      "type": "body"
+    }
+  ],
+  "raw_text": "重茶碗\n名物香炉\n尺長乱飾\n大丸盆ノ乱\n一棚構台子\n大戸ノ運\n台子所図\n大台子小台子寸方規矩等本式\n中央卓"
+}

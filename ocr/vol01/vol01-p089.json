@@ -1,0 +1,296 @@
+{
+  "page_id": "vol01-p089",
+  "volume": "vol01",
+  "spread": 45,
+  "side": "right",
+  "source": {
+    "archive": "国立公文書館デジタルアーカイブ",
+    "item_id": "4350741",
+    "canvas_id": "C102559309200",
+    "canvas_index": 45,
+    "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C102559309200/iiif/M2018052914124843446_0045.jp2/pct:50,0,50,100/3000,/0/native.jpg",
+    "license": "PD"
+  },
+  "engine": {
+    "name": "NDL古典籍OCR-Lite",
+    "version": "39e076f3807840e44256eb8d0796301192a15b73",
+    "license": "CC BY 4.0"
+  },
+  "image": {
+    "width": 2305,
+    "height": 3000
+  },
+  "preprocessing": {
+    "stamp_mask": {
+      "sides": [
+        "right"
+      ],
+      "x_min": 0.8,
+      "y_min": 0.93
+    },
+    "discarded_lines": 0
+  },
+  "lines": [
+    {
+      "id": "l0001",
+      "ocr_id": 0,
+      "bbox": [
+        [
+          1455,
+          678
+        ],
+        [
+          1455,
+          1421
+        ],
+        [
+          1569,
+          678
+        ],
+        [
+          1569,
+          1421
+        ]
+      ],
+      "text": "今日寿七十",
+      "confidence": 0.742,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0002",
+      "ocr_id": 1,
+      "bbox": [
+        [
+          1279,
+          512
+        ],
+        [
+          1279,
+          2145
+        ],
+        [
+          1426,
+          512
+        ],
+        [
+          1426,
+          2145
+        ]
+      ],
+      "text": "三月三日重三桃花節",
+      "confidence": 0.789,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0003",
+      "ocr_id": 2,
+      "bbox": [
+        [
+          1115,
+          637
+        ],
+        [
+          1115,
+          920
+        ],
+        [
+          1240,
+          637
+        ],
+        [
+          1240,
+          920
+        ]
+      ],
+      "text": "曲水",
+      "confidence": 0.729,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0004",
+      "ocr_id": 3,
+      "bbox": [
+        [
+          935,
+          488
+        ],
+        [
+          935,
+          1730
+        ],
+        [
+          1070,
+          488
+        ],
+        [
+          1070,
+          1730
+        ]
+      ],
+      "text": "寒食立春後一百五日",
+      "confidence": 0.746,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0005",
+      "ocr_id": 4,
+      "bbox": [
+        [
+          751,
+          484
+        ],
+        [
+          751,
+          828
+        ],
+        [
+          905,
+          484
+        ],
+        [
+          905,
+          828
+        ]
+      ],
+      "text": "茶摘",
+      "confidence": 0.623,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0006",
+      "ocr_id": 5,
+      "bbox": [
+        [
+          602,
+          501
+        ],
+        [
+          602,
+          826
+        ],
+        [
+          725,
+          501
+        ],
+        [
+          725,
+          826
+        ]
+      ],
+      "text": "廿八日",
+      "confidence": 0.664,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0007",
+      "ocr_id": 6,
+      "bbox": [
+        [
+          398,
+          656
+        ],
+        [
+          398,
+          2580
+        ],
+        [
+          566,
+          656
+        ],
+        [
+          566,
+          2580
+        ]
+      ],
+      "text": "集雲庵南坊二世宗啓禅師正忌也",
+      "confidence": 0.889,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0008",
+      "ocr_id": 7,
+      "bbox": [
+        [
+          234,
+          662
+        ],
+        [
+          234,
+          2593
+        ],
+        [
+          393,
+          662
+        ],
+        [
+          393,
+          2593
+        ]
+      ],
+      "text": "文禄二癸巳年今月今日出シテレ為リ行脚",
+      "confidence": 0.891,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0009",
+      "ocr_id": 8,
+      "bbox": [
+        [
+          67,
+          505
+        ],
+        [
+          67,
+          788
+        ],
+        [
+          178,
+          505
+        ],
+        [
+          178,
+          788
+        ]
+      ],
+      "text": "不",
+      "confidence": 0.309,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0010",
+      "ocr_id": 9,
+      "bbox": [
+        [
+          25,
+          667
+        ],
+        [
+          25,
+          1997
+        ],
+        [
+          219,
+          667
+        ],
+        [
+          219,
+          1997
+        ]
+      ],
+      "text": "不知所終ル故以今日為正日ニ",
+      "confidence": 0.796,
+      "vertical": true,
+      "type": "body"
+    }
+  ],
+  "raw_text": "今日寿七十\n三月三日重三桃花節\n曲水\n寒食立春後一百五日\n茶摘\n廿八日\n集雲庵南坊二世宗啓禅師正忌也\n文禄二癸巳年今月今日出シテレ為リ行脚\n不\n不知所終ル故以今日為正日ニ"
+}

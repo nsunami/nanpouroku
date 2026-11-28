@@ -1,0 +1,270 @@
+{
+  "page_id": "vol01-p058",
+  "volume": "vol01",
+  "spread": 29,
+  "side": "left",
+  "source": {
+    "archive": "国立公文書館デジタルアーカイブ",
+    "item_id": "4350741",
+    "canvas_id": "C102559307600",
+    "canvas_index": 29,
+    "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C102559307600/iiif/M2018052914124843446_0029.jp2/pct:0,0,50,100/3000,/0/native.jpg",
+    "license": "PD"
+  },
+  "engine": {
+    "name": "NDL古典籍OCR-Lite",
+    "version": "39e076f3807840e44256eb8d0796301192a15b73",
+    "license": "CC BY 4.0"
+  },
+  "image": {
+    "width": 2305,
+    "height": 3000
+  },
+  "preprocessing": {
+    "stamp_mask": {
+      "sides": [
+        "right"
+      ],
+      "x_min": 0.8,
+      "y_min": 0.93
+    },
+    "discarded_lines": 0
+  },
+  "lines": [
+    {
+      "id": "l0001",
+      "ocr_id": 0,
+      "bbox": [
+        [
+          2062,
+          631
+        ],
+        [
+          2062,
+          2495
+        ],
+        [
+          2223,
+          631
+        ],
+        [
+          2223,
+          2495
+        ]
+      ],
+      "text": "硯料紙当日ノ客名附煙草盆",
+      "confidence": 0.809,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0002",
+      "ocr_id": 1,
+      "bbox": [
+        [
+          1883,
+          478
+        ],
+        [
+          1883,
+          1907
+        ],
+        [
+          2017,
+          478
+        ],
+        [
+          2017,
+          1907
+        ]
+      ],
+      "text": "雪陰ノ内用意ノ事口伝",
+      "confidence": 0.809,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0003",
+      "ocr_id": 2,
+      "bbox": [
+        [
+          1714,
+          485
+        ],
+        [
+          1714,
+          1421
+        ],
+        [
+          1846,
+          485
+        ],
+        [
+          1846,
+          1421
+        ]
+      ],
+      "text": "石灯籠内ノ事",
+      "confidence": 0.809,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0004",
+      "ocr_id": 3,
+      "bbox": [
+        [
+          1542,
+          489
+        ],
+        [
+          1542,
+          1918
+        ],
+        [
+          1679,
+          489
+        ],
+        [
+          1679,
+          1918
+        ]
+      ],
+      "text": "露地水ウチヤウノ事口伝",
+      "confidence": 0.869,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0005",
+      "ocr_id": 4,
+      "bbox": [
+        [
+          1365,
+          487
+        ],
+        [
+          1365,
+          1813
+        ],
+        [
+          1488,
+          487
+        ],
+        [
+          1488,
+          1813
+        ]
+      ],
+      "text": "草庵の内初座用意の事",
+      "confidence": 0.865,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0006",
+      "ocr_id": 5,
+      "bbox": [
+        [
+          1189,
+          674
+        ],
+        [
+          1189,
+          1697
+        ],
+        [
+          1331,
+          674
+        ],
+        [
+          1331,
+          1697
+        ]
+      ],
+      "text": "配合ノ数同規矩",
+      "confidence": 0.794,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0007",
+      "ocr_id": 6,
+      "bbox": [
+        [
+          1005,
+          699
+        ],
+        [
+          1005,
+          1727
+        ],
+        [
+          1133,
+          699
+        ],
+        [
+          1133,
+          1727
+        ]
+      ],
+      "text": "簾并ツキアケ等",
+      "confidence": 0.837,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0008",
+      "ocr_id": 7,
+      "bbox": [
+        [
+          837,
+          491
+        ],
+        [
+          837,
+          1609
+        ],
+        [
+          971,
+          491
+        ],
+        [
+          971,
+          1609
+        ]
+      ],
+      "text": "湯相火相の事口伝",
+      "confidence": 0.846,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0009",
+      "ocr_id": 8,
+      "bbox": [
+        [
+          667,
+          502
+        ],
+        [
+          667,
+          1587
+        ],
+        [
+          785,
+          502
+        ],
+        [
+          785,
+          1587
+        ]
+      ],
+      "text": "亭主装束ノ事",
+      "confidence": 0.821,
+      "vertical": true,
+      "type": "body"
+    }
+  ],
+  "raw_text": "硯料紙当日ノ客名附煙草盆\n雪陰ノ内用意ノ事口伝\n石灯籠内ノ事\n露地水ウチヤウノ事口伝\n草庵の内初座用意の事\n配合ノ数同規矩\n簾并ツキアケ等\n湯相火相の事口伝\n亭主装束ノ事"
+}

@@ -1,0 +1,296 @@
+{
+  "page_id": "vol01-p074",
+  "volume": "vol01",
+  "spread": 37,
+  "side": "left",
+  "source": {
+    "archive": "国立公文書館デジタルアーカイブ",
+    "item_id": "4350741",
+    "canvas_id": "C102559308400",
+    "canvas_index": 37,
+    "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C102559308400/iiif/M2018052914124843446_0037.jp2/pct:0,0,50,100/3000,/0/native.jpg",
+    "license": "PD"
+  },
+  "engine": {
+    "name": "NDL古典籍OCR-Lite",
+    "version": "39e076f3807840e44256eb8d0796301192a15b73",
+    "license": "CC BY 4.0"
+  },
+  "image": {
+    "width": 2305,
+    "height": 3000
+  },
+  "preprocessing": {
+    "stamp_mask": {
+      "sides": [
+        "right"
+      ],
+      "x_min": 0.8,
+      "y_min": 0.93
+    },
+    "discarded_lines": 0
+  },
+  "lines": [
+    {
+      "id": "l0001",
+      "ocr_id": 0,
+      "bbox": [
+        [
+          2018,
+          656
+        ],
+        [
+          2018,
+          2459
+        ],
+        [
+          2173,
+          656
+        ],
+        [
+          2173,
+          2459
+        ]
+      ],
+      "text": "唐金風炉鉄風炉油烟風炉",
+      "confidence": 0.781,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0002",
+      "ocr_id": 1,
+      "bbox": [
+        [
+          1837,
+          642
+        ],
+        [
+          1837,
+          2660
+        ],
+        [
+          1989,
+          642
+        ],
+        [
+          1989,
+          2660
+        ]
+      ],
+      "text": "眉風炉附肩ナシ風炉形品々付軽足乳足",
+      "confidence": 0.84,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0003",
+      "ocr_id": 2,
+      "bbox": [
+        [
+          1654,
+          481
+        ],
+        [
+          1654,
+          803
+        ],
+        [
+          1801,
+          481
+        ],
+        [
+          1801,
+          803
+        ]
+      ],
+      "text": "小板",
+      "confidence": 0.657,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0004",
+      "ocr_id": 3,
+      "bbox": [
+        [
+          1496,
+          663
+        ],
+        [
+          1496,
+          919
+        ],
+        [
+          1633,
+          663
+        ],
+        [
+          1633,
+          919
+        ]
+      ],
+      "text": "大小",
+      "confidence": 0.649,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0005",
+      "ocr_id": 4,
+      "bbox": [
+        [
+          1322,
+          661
+        ],
+        [
+          1322,
+          1852
+        ],
+        [
+          1459,
+          661
+        ],
+        [
+          1459,
+          1852
+        ]
+      ],
+      "text": "火卓前土器",
+      "confidence": 0.633,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0006",
+      "ocr_id": 5,
+      "bbox": [
+        [
+          1132,
+          514
+        ],
+        [
+          1132,
+          838
+        ],
+        [
+          1277,
+          514
+        ],
+        [
+          1277,
+          838
+        ]
+      ],
+      "text": "掛物",
+      "confidence": 0.624,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0007",
+      "ocr_id": 6,
+      "bbox": [
+        [
+          966,
+          648
+        ],
+        [
+          966,
+          2358
+        ],
+        [
+          1119,
+          648
+        ],
+        [
+          1119,
+          2358
+        ]
+      ],
+      "text": "墨跡絵絵賛器器記",
+      "confidence": 0.786,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0008",
+      "ocr_id": 7,
+      "bbox": [
+        [
+          911,
+          687
+        ],
+        [
+          911,
+          998
+        ],
+        [
+          993,
+          687
+        ],
+        [
+          993,
+          998
+        ]
+      ],
+      "text": "仏像ノ類",
+      "confidence": 0.54,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0009",
+      "ocr_id": 8,
+      "bbox": [
+        [
+          796,
+          662
+        ],
+        [
+          796,
+          1824
+        ],
+        [
+          945,
+          662
+        ],
+        [
+          945,
+          1824
+        ]
+      ],
+      "text": "竪長物大横物",
+      "confidence": 0.675,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0010",
+      "ocr_id": 9,
+      "bbox": [
+        [
+          589,
+          654
+        ],
+        [
+          589,
+          2639
+        ],
+        [
+          768,
+          654
+        ],
+        [
+          768,
+          2639
+        ]
+      ],
+      "text": "医術輪術一文字風亭",
+      "confidence": 0.767,
+      "vertical": true,
+      "type": "body"
+    }
+  ],
+  "raw_text": "唐金風炉鉄風炉油烟風炉\n眉風炉附肩ナシ風炉形品々付軽足乳足\n小板\n大小\n火卓前土器\n掛物\n墨跡絵絵賛器器記\n仏像ノ類\n竪長物大横物\n医術輪術一文字風亭"
+}

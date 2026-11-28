@@ -1,0 +1,114 @@
+{
+  "page_id": "vol01-p001",
+  "volume": "vol01",
+  "spread": 1,
+  "side": "right",
+  "source": {
+    "archive": "国立公文書館デジタルアーカイブ",
+    "item_id": "4350741",
+    "canvas_id": "C102559304800",
+    "canvas_index": 1,
+    "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C102559304800/iiif/M2018052914124843446_0001.jp2/pct:50,0,50,100/3000,/0/native.jpg",
+    "license": "PD"
+  },
+  "engine": {
+    "name": "NDL古典籍OCR-Lite",
+    "version": "39e076f3807840e44256eb8d0796301192a15b73",
+    "license": "CC BY 4.0"
+  },
+  "image": {
+    "width": 2305,
+    "height": 3000
+  },
+  "preprocessing": {
+    "stamp_mask": {
+      "sides": [
+        "right"
+      ],
+      "x_min": 0.8,
+      "y_min": 0.93
+    },
+    "discarded_lines": 0
+  },
+  "lines": [
+    {
+      "id": "l0001",
+      "ocr_id": 1,
+      "bbox": [
+        [
+          466,
+          1360
+        ],
+        [
+          466,
+          1829
+        ],
+        [
+          629,
+          1360
+        ],
+        [
+          629,
+          1829
+        ]
+      ],
+      "text": "CYM",
+      "confidence": 0.676,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0002",
+      "ocr_id": 0,
+      "bbox": [
+        [
+          462,
+          134
+        ],
+        [
+          462,
+          800
+        ],
+        [
+          554,
+          134
+        ],
+        [
+          554,
+          800
+        ]
+      ],
+      "text": "Kodak Gray Scale",
+      "confidence": 0.744,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0003",
+      "ocr_id": 2,
+      "bbox": [
+        [
+          303,
+          63
+        ],
+        [
+          303,
+          2338
+        ],
+        [
+          412,
+          63
+        ],
+        [
+          412,
+          2338
+        ]
+      ],
+      "text": "A123456M8910101112131415B171819",
+      "confidence": 0.396,
+      "vertical": true,
+      "type": "body"
+    }
+  ],
+  "raw_text": "CYM\nKodak Gray Scale\nA123456M8910101112131415B171819"
+}

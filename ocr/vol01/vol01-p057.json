@@ -1,0 +1,270 @@
+{
+  "page_id": "vol01-p057",
+  "volume": "vol01",
+  "spread": 29,
+  "side": "right",
+  "source": {
+    "archive": "国立公文書館デジタルアーカイブ",
+    "item_id": "4350741",
+    "canvas_id": "C102559307600",
+    "canvas_index": 29,
+    "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C102559307600/iiif/M2018052914124843446_0029.jp2/pct:50,0,50,100/3000,/0/native.jpg",
+    "license": "PD"
+  },
+  "engine": {
+    "name": "NDL古典籍OCR-Lite",
+    "version": "39e076f3807840e44256eb8d0796301192a15b73",
+    "license": "CC BY 4.0"
+  },
+  "image": {
+    "width": 2305,
+    "height": 3000
+  },
+  "preprocessing": {
+    "stamp_mask": {
+      "sides": [
+        "right"
+      ],
+      "x_min": 0.8,
+      "y_min": 0.93
+    },
+    "discarded_lines": 0
+  },
+  "lines": [
+    {
+      "id": "l0001",
+      "ocr_id": 0,
+      "bbox": [
+        [
+          1441,
+          536
+        ],
+        [
+          1441,
+          893
+        ],
+        [
+          1610,
+          536
+        ],
+        [
+          1610,
+          893
+        ]
+      ],
+      "text": "屏風",
+      "confidence": 0.84,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0002",
+      "ocr_id": 1,
+      "bbox": [
+        [
+          1247,
+          868
+        ],
+        [
+          1247,
+          1458
+        ],
+        [
+          1409,
+          868
+        ],
+        [
+          1409,
+          1458
+        ]
+      ],
+      "text": "交会部",
+      "confidence": 0.802,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0003",
+      "ocr_id": 2,
+      "bbox": [
+        [
+          1066,
+          503
+        ],
+        [
+          1066,
+          2117
+        ],
+        [
+          1228,
+          503
+        ],
+        [
+          1228,
+          2117
+        ]
+      ],
+      "text": "茶会案内并会後謝礼の法",
+      "confidence": 0.882,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0004",
+      "ocr_id": 3,
+      "bbox": [
+        [
+          921,
+          518
+        ],
+        [
+          921,
+          2098
+        ],
+        [
+          1070,
+          518
+        ],
+        [
+          1070,
+          2098
+        ]
+      ],
+      "text": "上客世礼の貴賤にヨラサル事",
+      "confidence": 0.879,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0005",
+      "ocr_id": 4,
+      "bbox": [
+        [
+          735,
+          516
+        ],
+        [
+          735,
+          1755
+        ],
+        [
+          892,
+          516
+        ],
+        [
+          892,
+          1755
+        ]
+      ],
+      "text": "露地草菴掃除の法",
+      "confidence": 0.864,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0006",
+      "ocr_id": 5,
+      "bbox": [
+        [
+          583,
+          509
+        ],
+        [
+          583,
+          1450
+        ],
+        [
+          724,
+          509
+        ],
+        [
+          724,
+          1450
+        ]
+      ],
+      "text": "露地大戸事",
+      "confidence": 0.835,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0007",
+      "ocr_id": 6,
+      "bbox": [
+        [
+          384,
+          498
+        ],
+        [
+          384,
+          1898
+        ],
+        [
+          531,
+          498
+        ],
+        [
+          531,
+          1898
+        ]
+      ],
+      "text": "腰掛ニ置べき諸具ノ事",
+      "confidence": 0.854,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0008",
+      "ocr_id": 7,
+      "bbox": [
+        [
+          225,
+          627
+        ],
+        [
+          225,
+          2488
+        ],
+        [
+          373,
+          627
+        ],
+        [
+          373,
+          2488
+        ]
+      ],
+      "text": "着板版但喚鐘にても折にても",
+      "confidence": 0.853,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0009",
+      "ocr_id": 8,
+      "bbox": [
+        [
+          36,
+          659
+        ],
+        [
+          36,
+          2374
+        ],
+        [
+          168,
+          659
+        ],
+        [
+          168,
+          2374
+        ]
+      ],
+      "text": "同座但客ノ数次第并上座下座",
+      "confidence": 0.853,
+      "vertical": true,
+      "type": "body"
+    }
+  ],
+  "raw_text": "屏風\n交会部\n茶会案内并会後謝礼の法\n上客世礼の貴賤にヨラサル事\n露地草菴掃除の法\n露地大戸事\n腰掛ニ置べき諸具ノ事\n着板版但喚鐘にても折にても\n同座但客ノ数次第并上座下座"
+}

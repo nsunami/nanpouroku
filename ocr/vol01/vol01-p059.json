@@ -1,0 +1,270 @@
+{
+  "page_id": "vol01-p059",
+  "volume": "vol01",
+  "spread": 30,
+  "side": "right",
+  "source": {
+    "archive": "国立公文書館デジタルアーカイブ",
+    "item_id": "4350741",
+    "canvas_id": "C102559307700",
+    "canvas_index": 30,
+    "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C102559307700/iiif/M2018052914124843446_0030.jp2/pct:50,0,50,100/3000,/0/native.jpg",
+    "license": "PD"
+  },
+  "engine": {
+    "name": "NDL古典籍OCR-Lite",
+    "version": "39e076f3807840e44256eb8d0796301192a15b73",
+    "license": "CC BY 4.0"
+  },
+  "image": {
+    "width": 2305,
+    "height": 3000
+  },
+  "preprocessing": {
+    "stamp_mask": {
+      "sides": [
+        "right"
+      ],
+      "x_min": 0.8,
+      "y_min": 0.93
+    },
+    "discarded_lines": 0
+  },
+  "lines": [
+    {
+      "id": "l0001",
+      "ocr_id": 0,
+      "bbox": [
+        [
+          1406,
+          655
+        ],
+        [
+          1406,
+          2464
+        ],
+        [
+          1544,
+          655
+        ],
+        [
+          1544,
+          2464
+        ]
+      ],
+      "text": "肩衣十徳等僧侶は直綴鐶絡等",
+      "confidence": 0.872,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0002",
+      "ocr_id": 1,
+      "bbox": [
+        [
+          1232,
+          670
+        ],
+        [
+          1232,
+          2501
+        ],
+        [
+          1380,
+          670
+        ],
+        [
+          1380,
+          2501
+        ]
+      ],
+      "text": "鼻紙楊枝悦中縮巾足袋",
+      "confidence": 0.868,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0003",
+      "ocr_id": 2,
+      "bbox": [
+        [
+          1072,
+          680
+        ],
+        [
+          1072,
+          818
+        ],
+        [
+          1196,
+          680
+        ],
+        [
+          1196,
+          818
+        ]
+      ],
+      "text": "伯",
+      "confidence": 0.746,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0004",
+      "ocr_id": 3,
+      "bbox": [
+        [
+          903,
+          467
+        ],
+        [
+          903,
+          1394
+        ],
+        [
+          1040,
+          467
+        ],
+        [
+          1040,
+          1394
+        ]
+      ],
+      "text": "亭主迎ニ出ル法",
+      "confidence": 0.841,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0005",
+      "ocr_id": 4,
+      "bbox": [
+        [
+          735,
+          642
+        ],
+        [
+          735,
+          1634
+        ],
+        [
+          851,
+          642
+        ],
+        [
+          851,
+          1634
+        ]
+      ],
+      "text": "ヨ市紀中等作用",
+      "confidence": 0.868,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0006",
+      "ocr_id": 5,
+      "bbox": [
+        [
+          530,
+          647
+        ],
+        [
+          530,
+          2467
+        ],
+        [
+          700,
+          647
+        ],
+        [
+          700,
+          2467
+        ]
+      ],
+      "text": "枝折戸挙竇戸猿戸ノ差掛",
+      "confidence": 0.855,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0007",
+      "ocr_id": 6,
+      "bbox": [
+        [
+          378,
+          656
+        ],
+        [
+          378,
+          1424
+        ],
+        [
+          506,
+          656
+        ],
+        [
+          506,
+          1424
+        ]
+      ],
+      "text": "一礼心用ノ事",
+      "confidence": 0.79,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0008",
+      "ocr_id": 7,
+      "bbox": [
+        [
+          199,
+          468
+        ],
+        [
+          199,
+          1633
+        ],
+        [
+          350,
+          468
+        ],
+        [
+          350,
+          1633
+        ]
+      ],
+      "text": "一手水鉢ノ水改ル事",
+      "confidence": 0.812,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0009",
+      "ocr_id": 8,
+      "bbox": [
+        [
+          5,
+          612
+        ],
+        [
+          5,
+          2479
+        ],
+        [
+          161,
+          612
+        ],
+        [
+          161,
+          2479
+        ]
+      ],
+      "text": "小手桶作用井水ツルベノ作用",
+      "confidence": 0.808,
+      "vertical": true,
+      "type": "body"
+    }
+  ],
+  "raw_text": "肩衣十徳等僧侶は直綴鐶絡等\n鼻紙楊枝悦中縮巾足袋\n伯\n亭主迎ニ出ル法\nヨ市紀中等作用\n枝折戸挙竇戸猿戸ノ差掛\n一礼心用ノ事\n一手水鉢ノ水改ル事\n小手桶作用井水ツルベノ作用"
+}

@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+
+{% block title %}{{ heading }} — 南方録 全文{% endblock %}
+
+{% block content %}
+<header class="page-heading">
+  <p class="kicker">Translation</p>
+  <h1>{{ heading }}</h1>
+  <p class="lead">{{ intro }}</p>
+</header>
+
+{% if groups %}
+<div class="translation-groups">
+  {% for group in groups %}
+  <section class="translation-group">
+    <div class="section-heading">
+      <h2><a href="{{ url('/translation/' ~ group.volume.id ~ '/') }}">{{ group.volume.title }}</a></h2>
+      <span class="meta">{{ group.pages|length }}ページ</span>
+    </div>
+    <div class="translation-list">
+      {% for item in group.pages %}
+      <a class="translation-card" href="{{ item.url }}">
+        <span class="translation-card__title">{{ item.title }}</span>
+        <span class="translation-card__meta">{{ item.slug }} · {{ item.passages|length }}節 · {{ item.status_label }}</span>
+        <span class="translation-card__excerpt">{% if item.passages %}{{ item.passages[0].modern[:90] }}{% if item.passages[0].modern|length > 90 %}…{% endif %}{% else %}（節がありません）{% endif %}</span>
+      </a>
+      {% endfor %}
+    </div>
+  </section>
+  {% endfor %}
+</div>
+{% else %}
+<p class="notice">まだ現代語訳はありません。</p>
+{% endif %}
+
+<p class="footnote">
+  AI下訳は、原文と照合して校正するまで確定訳ではありません。
+  原文の状態と訳の状態を、それぞれのページに表示しています。
+</p>
+{% endblock %}

@@ -1,0 +1,270 @@
+{
+  "page_id": "vol01-p100",
+  "volume": "vol01",
+  "spread": 50,
+  "side": "left",
+  "source": {
+    "archive": "国立公文書館デジタルアーカイブ",
+    "item_id": "4350741",
+    "canvas_id": "C102559309700",
+    "canvas_index": 50,
+    "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C102559309700/iiif/M2018052914124843446_0050.jp2/pct:0,0,50,100/3000,/0/native.jpg",
+    "license": "PD"
+  },
+  "engine": {
+    "name": "NDL古典籍OCR-Lite",
+    "version": "39e076f3807840e44256eb8d0796301192a15b73",
+    "license": "CC BY 4.0"
+  },
+  "image": {
+    "width": 2305,
+    "height": 3000
+  },
+  "preprocessing": {
+    "stamp_mask": {
+      "sides": [
+        "right"
+      ],
+      "x_min": 0.8,
+      "y_min": 0.93
+    },
+    "discarded_lines": 0
+  },
+  "lines": [
+    {
+      "id": "l0001",
+      "ocr_id": 0,
+      "bbox": [
+        [
+          1990,
+          443
+        ],
+        [
+          1990,
+          1571
+        ],
+        [
+          2159,
+          443
+        ],
+        [
+          2159,
+          1571
+        ]
+      ],
+      "text": "○喫茶南方録目録坤",
+      "confidence": 0.783,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0002",
+      "ocr_id": 1,
+      "bbox": [
+        [
+          1810,
+          644
+        ],
+        [
+          1810,
+          1188
+        ],
+        [
+          1950,
+          644
+        ],
+        [
+          1950,
+          1188
+        ]
+      ],
+      "text": "○秘伝之目",
+      "confidence": 0.782,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0003",
+      "ocr_id": 2,
+      "bbox": [
+        [
+          1651,
+          734
+        ],
+        [
+          1651,
+          1574
+        ],
+        [
+          1795,
+          734
+        ],
+        [
+          1795,
+          1574
+        ]
+      ],
+      "text": "○書院台子之内",
+      "confidence": 0.861,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0004",
+      "ocr_id": 3,
+      "bbox": [
+        [
+          1475,
+          500
+        ],
+        [
+          1475,
+          1572
+        ],
+        [
+          1624,
+          500
+        ],
+        [
+          1624,
+          1572
+        ]
+      ],
+      "text": "南西北面書院ノ本式",
+      "confidence": 0.85,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0005",
+      "ocr_id": 4,
+      "bbox": [
+        [
+          1291,
+          500
+        ],
+        [
+          1291,
+          1793
+        ],
+        [
+          1429,
+          500
+        ],
+        [
+          1429,
+          1793
+        ]
+      ],
+      "text": "順逆押板本式附打敷",
+      "confidence": 0.846,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0006",
+      "ocr_id": 5,
+      "bbox": [
+        [
+          1128,
+          498
+        ],
+        [
+          1128,
+          1165
+        ],
+        [
+          1262,
+          498
+        ],
+        [
+          1262,
+          1165
+        ]
+      ],
+      "text": "三具足本式",
+      "confidence": 0.738,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0007",
+      "ocr_id": 6,
+      "bbox": [
+        [
+          940,
+          486
+        ],
+        [
+          940,
+          2069
+        ],
+        [
+          1122,
+          486
+        ],
+        [
+          1122,
+          2069
+        ]
+      ],
+      "text": "三幅対二幅対一幅小絵等",
+      "confidence": 0.85,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0008",
+      "ocr_id": 7,
+      "bbox": [
+        [
+          767,
+          668
+        ],
+        [
+          767,
+          2156
+        ],
+        [
+          912,
+          668
+        ],
+        [
+          912,
+          2156
+        ]
+      ],
+      "text": "附掛柳巻ヤウ外題ヲシヤウ",
+      "confidence": 0.875,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0009",
+      "ocr_id": 8,
+      "bbox": [
+        [
+          599,
+          833
+        ],
+        [
+          599,
+          1495
+        ],
+        [
+          745,
+          833
+        ],
+        [
+          745,
+          1495
+        ]
+      ],
+      "text": "三ツ釘本式",
+      "confidence": 0.847,
+      "vertical": true,
+      "type": "body"
+    }
+  ],
+  "raw_text": "○喫茶南方録目録坤\n○秘伝之目\n○書院台子之内\n南西北面書院ノ本式\n順逆押板本式附打敷\n三具足本式\n三幅対二幅対一幅小絵等\n附掛柳巻ヤウ外題ヲシヤウ\n三ツ釘本式"
+}

@@ -1,0 +1,374 @@
+{
+  "page_id": "vol01-p083",
+  "volume": "vol01",
+  "spread": 42,
+  "side": "right",
+  "source": {
+    "archive": "国立公文書館デジタルアーカイブ",
+    "item_id": "4350741",
+    "canvas_id": "C102559308900",
+    "canvas_index": 42,
+    "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C102559308900/iiif/M2018052914124843446_0042.jp2/pct:50,0,50,100/3000,/0/native.jpg",
+    "license": "PD"
+  },
+  "engine": {
+    "name": "NDL古典籍OCR-Lite",
+    "version": "39e076f3807840e44256eb8d0796301192a15b73",
+    "license": "CC BY 4.0"
+  },
+  "image": {
+    "width": 2305,
+    "height": 3000
+  },
+  "preprocessing": {
+    "stamp_mask": {
+      "sides": [
+        "right"
+      ],
+      "x_min": 0.8,
+      "y_min": 0.93
+    },
+    "discarded_lines": 0
+  },
+  "lines": [
+    {
+      "id": "l0001",
+      "ocr_id": 0,
+      "bbox": [
+        [
+          1446,
+          647
+        ],
+        [
+          1446,
+          2083
+        ],
+        [
+          1580,
+          647
+        ],
+        [
+          1580,
+          2083
+        ]
+      ],
+      "text": "茶ニスケヤウ客ノム時持ヤウ",
+      "confidence": 0.876,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0002",
+      "ocr_id": 1,
+      "bbox": [
+        [
+          1281,
+          487
+        ],
+        [
+          1281,
+          1459
+        ],
+        [
+          1416,
+          487
+        ],
+        [
+          1416,
+          1459
+        ]
+      ],
+      "text": "茶通箱口伝たシ",
+      "confidence": 0.878,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0003",
+      "ocr_id": 2,
+      "bbox": [
+        [
+          1110,
+          489
+        ],
+        [
+          1110,
+          845
+        ],
+        [
+          1230,
+          489
+        ],
+        [
+          1230,
+          845
+        ]
+      ],
+      "text": "茶箱",
+      "confidence": 0.803,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0004",
+      "ocr_id": 3,
+      "bbox": [
+        [
+          945,
+          685
+        ],
+        [
+          945,
+          1679
+        ],
+        [
+          1081,
+          685
+        ],
+        [
+          1081,
+          1679
+        ]
+      ],
+      "text": "禁火会ニ用之口伝",
+      "confidence": 0.774,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0005",
+      "ocr_id": 4,
+      "bbox": [
+        [
+          753,
+          482
+        ],
+        [
+          753,
+          1058
+        ],
+        [
+          885,
+          482
+        ],
+        [
+          885,
+          1058
+        ]
+      ],
+      "text": "置棚品々",
+      "confidence": 0.635,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0006",
+      "ocr_id": 5,
+      "bbox": [
+        [
+          675,
+          1006
+        ],
+        [
+          675,
+          1164
+        ],
+        [
+          769,
+          1006
+        ],
+        [
+          769,
+          1164
+        ]
+      ],
+      "text": "木代",
+      "confidence": 0.653,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0007",
+      "ocr_id": 6,
+      "bbox": [
+        [
+          580,
+          681
+        ],
+        [
+          580,
+          973
+        ],
+        [
+          718,
+          681
+        ],
+        [
+          718,
+          973
+        ]
+      ],
+      "text": "袋棚",
+      "confidence": 0.644,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0008",
+      "ocr_id": 7,
+      "bbox": [
+        [
+          574,
+          648
+        ],
+        [
+          574,
+          2247
+        ],
+        [
+          739,
+          648
+        ],
+        [
+          739,
+          2247
+        ]
+      ],
+      "text": "袋棚棚棚板棚棚棚棚板板",
+      "confidence": 0.481,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0009",
+      "ocr_id": 8,
+      "bbox": [
+        [
+          398,
+          661
+        ],
+        [
+          398,
+          2400
+        ],
+        [
+          555,
+          661
+        ],
+        [
+          555,
+          2400
+        ]
+      ],
+      "text": "洞棚丸棚ヨシ棚結鴎棚",
+      "confidence": 0.763,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0010",
+      "ocr_id": 10,
+      "bbox": [
+        [
+          311,
+          969
+        ],
+        [
+          311,
+          1175
+        ],
+        [
+          390,
+          969
+        ],
+        [
+          390,
+          1175
+        ]
+      ],
+      "text": "中央",
+      "confidence": 0.787,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0011",
+      "ocr_id": 9,
+      "bbox": [
+        [
+          257,
+          708
+        ],
+        [
+          257,
+          949
+        ],
+        [
+          344,
+          708
+        ],
+        [
+          344,
+          949
+        ]
+      ],
+      "text": "早",
+      "confidence": 0.658,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0012",
+      "ocr_id": 11,
+      "bbox": [
+        [
+          208,
+          976
+        ],
+        [
+          208,
+          1199
+        ],
+        [
+          288,
+          976
+        ],
+        [
+          288,
+          1199
+        ]
+      ],
+      "text": "常ノ",
+      "confidence": 0.725,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0013",
+      "ocr_id": 12,
+      "bbox": [
+        [
+          74,
+          2039
+        ],
+        [
+          74,
+          2415
+        ],
+        [
+          193,
+          2039
+        ],
+        [
+          193,
+          2415
+        ]
+      ],
+      "text": "廿四日",
+      "confidence": 0.307,
+      "vertical": true,
+      "type": "body"
+    }
+  ],
+  "raw_text": "茶ニスケヤウ客ノム時持ヤウ\n茶通箱口伝たシ\n茶箱\n禁火会ニ用之口伝\n置棚品々\n木代\n袋棚\n袋棚棚棚板棚棚棚棚板板\n洞棚丸棚ヨシ棚結鴎棚\n中央\n早\n常ノ\n廿四日"
+}

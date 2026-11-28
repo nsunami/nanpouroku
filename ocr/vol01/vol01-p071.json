@@ -1,0 +1,270 @@
+{
+  "page_id": "vol01-p071",
+  "volume": "vol01",
+  "spread": 36,
+  "side": "right",
+  "source": {
+    "archive": "国立公文書館デジタルアーカイブ",
+    "item_id": "4350741",
+    "canvas_id": "C102559308300",
+    "canvas_index": 36,
+    "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C102559308300/iiif/M2018052914124843446_0036.jp2/pct:50,0,50,100/3000,/0/native.jpg",
+    "license": "PD"
+  },
+  "engine": {
+    "name": "NDL古典籍OCR-Lite",
+    "version": "39e076f3807840e44256eb8d0796301192a15b73",
+    "license": "CC BY 4.0"
+  },
+  "image": {
+    "width": 2305,
+    "height": 3000
+  },
+  "preprocessing": {
+    "stamp_mask": {
+      "sides": [
+        "right"
+      ],
+      "x_min": 0.8,
+      "y_min": 0.93
+    },
+    "discarded_lines": 0
+  },
+  "lines": [
+    {
+      "id": "l0001",
+      "ocr_id": 0,
+      "bbox": [
+        [
+          1447,
+          656
+        ],
+        [
+          1447,
+          1976
+        ],
+        [
+          1583,
+          656
+        ],
+        [
+          1583,
+          1976
+        ]
+      ],
+      "text": "火相炉ト別ニシテ一ナルコト",
+      "confidence": 0.832,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0002",
+      "ocr_id": 1,
+      "bbox": [
+        [
+          1280,
+          666
+        ],
+        [
+          1280,
+          1478
+        ],
+        [
+          1418,
+          666
+        ],
+        [
+          1418,
+          1478
+        ]
+      ],
+      "text": "水一柄杓ノコト",
+      "confidence": 0.835,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0003",
+      "ocr_id": 2,
+      "bbox": [
+        [
+          1090,
+          644
+        ],
+        [
+          1090,
+          2572
+        ],
+        [
+          1243,
+          644
+        ],
+        [
+          1243,
+          2572
+        ]
+      ],
+      "text": "実次第点茶始終ノ作用一々目ハ旧各之",
+      "confidence": 0.859,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0004",
+      "ocr_id": 3,
+      "bbox": [
+        [
+          924,
+          497
+        ],
+        [
+          924,
+          1492
+        ],
+        [
+          1067,
+          497
+        ],
+        [
+          1067,
+          1492
+        ]
+      ],
+      "text": "残火会口伝",
+      "confidence": 0.644,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0005",
+      "ocr_id": 4,
+      "bbox": [
+        [
+          760,
+          493
+        ],
+        [
+          760,
+          1491
+        ],
+        [
+          897,
+          493
+        ],
+        [
+          897,
+          1491
+        ]
+      ],
+      "text": "跡見会口伝",
+      "confidence": 0.777,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0006",
+      "ocr_id": 5,
+      "bbox": [
+        [
+          589,
+          480
+        ],
+        [
+          589,
+          1729
+        ],
+        [
+          733,
+          480
+        ],
+        [
+          733,
+          1729
+        ]
+      ],
+      "text": "一丈室会二様口伝",
+      "confidence": 0.757,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0007",
+      "ocr_id": 6,
+      "bbox": [
+        [
+          411,
+          664
+        ],
+        [
+          411,
+          1492
+        ],
+        [
+          555,
+          664
+        ],
+        [
+          555,
+          1492
+        ]
+      ],
+      "text": "釣釜口伝",
+      "confidence": 0.604,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0008",
+      "ocr_id": 7,
+      "bbox": [
+        [
+          240,
+          664
+        ],
+        [
+          240,
+          1580
+        ],
+        [
+          385,
+          664
+        ],
+        [
+          385,
+          1580
+        ]
+      ],
+      "text": "置棚ノコト品多ミ",
+      "confidence": 0.741,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0009",
+      "ocr_id": 8,
+      "bbox": [
+        [
+          34,
+          478
+        ],
+        [
+          34,
+          1533
+        ],
+        [
+          190,
+          478
+        ],
+        [
+          190,
+          1533
+        ]
+      ],
+      "text": "一独客ノ会口伝",
+      "confidence": 0.758,
+      "vertical": true,
+      "type": "body"
+    }
+  ],
+  "raw_text": "火相炉ト別ニシテ一ナルコト\n水一柄杓ノコト\n実次第点茶始終ノ作用一々目ハ旧各之\n残火会口伝\n跡見会口伝\n一丈室会二様口伝\n釣釜口伝\n置棚ノコト品多ミ\n一独客ノ会口伝"
+}

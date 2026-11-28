@@ -1,0 +1,270 @@
+{
+  "page_id": "vol01-p062",
+  "volume": "vol01",
+  "spread": 31,
+  "side": "left",
+  "source": {
+    "archive": "国立公文書館デジタルアーカイブ",
+    "item_id": "4350741",
+    "canvas_id": "C102559307800",
+    "canvas_index": 31,
+    "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C102559307800/iiif/M2018052914124843446_0031.jp2/pct:0,0,50,100/3000,/0/native.jpg",
+    "license": "PD"
+  },
+  "engine": {
+    "name": "NDL古典籍OCR-Lite",
+    "version": "39e076f3807840e44256eb8d0796301192a15b73",
+    "license": "CC BY 4.0"
+  },
+  "image": {
+    "width": 2305,
+    "height": 3000
+  },
+  "preprocessing": {
+    "stamp_mask": {
+      "sides": [
+        "right"
+      ],
+      "x_min": 0.8,
+      "y_min": 0.93
+    },
+    "discarded_lines": 0
+  },
+  "lines": [
+    {
+      "id": "l0001",
+      "ocr_id": 0,
+      "bbox": [
+        [
+          2051,
+          480
+        ],
+        [
+          2051,
+          1465
+        ],
+        [
+          2183,
+          480
+        ],
+        [
+          2183,
+          1465
+        ]
+      ],
+      "text": "懐石ノ法口伝",
+      "confidence": 0.663,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0002",
+      "ocr_id": 1,
+      "bbox": [
+        [
+          1874,
+          482
+        ],
+        [
+          1874,
+          2136
+        ],
+        [
+          2024,
+          482
+        ],
+        [
+          2024,
+          2136
+        ]
+      ],
+      "text": "中立ノ時火相心ヲ用ル事口伝",
+      "confidence": 0.848,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0003",
+      "ocr_id": 2,
+      "bbox": [
+        [
+          1719,
+          667
+        ],
+        [
+          1719,
+          1497
+        ],
+        [
+          1842,
+          667
+        ],
+        [
+          1842,
+          1497
+        ]
+      ],
+      "text": "夏久々別アルコト",
+      "confidence": 0.803,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0004",
+      "ocr_id": 3,
+      "bbox": [
+        [
+          1527,
+          491
+        ],
+        [
+          1527,
+          1684
+        ],
+        [
+          1676,
+          491
+        ],
+        [
+          1676,
+          1684
+        ]
+      ],
+      "text": "亭主後座ヲ設ル事",
+      "confidence": 0.774,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0005",
+      "ocr_id": 4,
+      "bbox": [
+        [
+          1351,
+          695
+        ],
+        [
+          1351,
+          1691
+        ],
+        [
+          1500,
+          695
+        ],
+        [
+          1500,
+          1691
+        ]
+      ],
+      "text": "配合ノ数同規矩",
+      "confidence": 0.823,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0006",
+      "ocr_id": 5,
+      "bbox": [
+        [
+          1171,
+          707
+        ],
+        [
+          1171,
+          1660
+        ],
+        [
+          1298,
+          707
+        ],
+        [
+          1298,
+          1660
+        ]
+      ],
+      "text": "簾并ツキアケ等",
+      "confidence": 0.827,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0007",
+      "ocr_id": 6,
+      "bbox": [
+        [
+          1011,
+          481
+        ],
+        [
+          1011,
+          2517
+        ],
+        [
+          1174,
+          481
+        ],
+        [
+          1174,
+          2517
+        ]
+      ],
+      "text": "花ヲイクル事付恐而イケサル花ノフ",
+      "confidence": 0.86,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0008",
+      "ocr_id": 7,
+      "bbox": [
+        [
+          834,
+          528
+        ],
+        [
+          834,
+          1786
+        ],
+        [
+          956,
+          528
+        ],
+        [
+          956,
+          1786
+        ]
+      ],
+      "text": "案内ノドラ打ヤウノ事",
+      "confidence": 0.874,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0009",
+      "ocr_id": 8,
+      "bbox": [
+        [
+          653,
+          678
+        ],
+        [
+          653,
+          2617
+        ],
+        [
+          807,
+          678
+        ],
+        [
+          807,
+          2617
+        ]
+      ],
+      "text": "数ノ故実飯喚鐘木魚拵ニテモ",
+      "confidence": 0.749,
+      "vertical": true,
+      "type": "body"
+    }
+  ],
+  "raw_text": "懐石ノ法口伝\n中立ノ時火相心ヲ用ル事口伝\n夏久々別アルコト\n亭主後座ヲ設ル事\n配合ノ数同規矩\n簾并ツキアケ等\n花ヲイクル事付恐而イケサル花ノフ\n案内ノドラ打ヤウノ事\n数ノ故実飯喚鐘木魚拵ニテモ"
+}

@@ -1,0 +1,322 @@
+{
+  "page_id": "vol01-p076",
+  "volume": "vol01",
+  "spread": 38,
+  "side": "left",
+  "source": {
+    "archive": "国立公文書館デジタルアーカイブ",
+    "item_id": "4350741",
+    "canvas_id": "C102559308500",
+    "canvas_index": 38,
+    "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C102559308500/iiif/M2018052914124843446_0038.jp2/pct:0,0,50,100/3000,/0/native.jpg",
+    "license": "PD"
+  },
+  "engine": {
+    "name": "NDL古典籍OCR-Lite",
+    "version": "39e076f3807840e44256eb8d0796301192a15b73",
+    "license": "CC BY 4.0"
+  },
+  "image": {
+    "width": 2305,
+    "height": 3000
+  },
+  "preprocessing": {
+    "stamp_mask": {
+      "sides": [
+        "right"
+      ],
+      "x_min": 0.8,
+      "y_min": 0.93
+    },
+    "discarded_lines": 0
+  },
+  "lines": [
+    {
+      "id": "l0001",
+      "ocr_id": 0,
+      "bbox": [
+        [
+          2035,
+          656
+        ],
+        [
+          2035,
+          2437
+        ],
+        [
+          2184,
+          656
+        ],
+        [
+          2184,
+          2437
+        ]
+      ],
+      "text": "金輪寺巻中次フキ薬器",
+      "confidence": 0.816,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0002",
+      "ocr_id": 1,
+      "bbox": [
+        [
+          1847,
+          644
+        ],
+        [
+          1847,
+          2272
+        ],
+        [
+          1985,
+          644
+        ],
+        [
+          1985,
+          2272
+        ]
+      ],
+      "text": "籃器寸切紹鴎ウツシ棗",
+      "confidence": 0.84,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0003",
+      "ocr_id": 2,
+      "bbox": [
+        [
+          1674,
+          668
+        ],
+        [
+          1674,
+          1656
+        ],
+        [
+          1796,
+          668
+        ],
+        [
+          1796,
+          1656
+        ]
+      ],
+      "text": "蓋品々附内張ノコト",
+      "confidence": 0.83,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0004",
+      "ocr_id": 3,
+      "bbox": [
+        [
+          1608,
+          705
+        ],
+        [
+          1608,
+          1074
+        ],
+        [
+          1684,
+          705
+        ],
+        [
+          1684,
+          1074
+        ]
+      ],
+      "text": "袋御長緒",
+      "confidence": 0.543,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0005",
+      "ocr_id": 4,
+      "bbox": [
+        [
+          1590,
+          711
+        ],
+        [
+          1590,
+          825
+        ],
+        [
+          1666,
+          711
+        ],
+        [
+          1666,
+          825
+        ]
+      ],
+      "text": "此度",
+      "confidence": 0.317,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0006",
+      "ocr_id": 5,
+      "bbox": [
+        [
+          1503,
+          839
+        ],
+        [
+          1503,
+          1336
+        ],
+        [
+          1644,
+          839
+        ],
+        [
+          1644,
+          1336
+        ]
+      ],
+      "text": "金入純子",
+      "confidence": 0.81,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0007",
+      "ocr_id": 6,
+      "bbox": [
+        [
+          1322,
+          657
+        ],
+        [
+          1322,
+          851
+        ],
+        [
+          1445,
+          657
+        ],
+        [
+          1445,
+          851
+        ]
+      ],
+      "text": "金",
+      "confidence": 0.726,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0008",
+      "ocr_id": 7,
+      "bbox": [
+        [
+          1138,
+          798
+        ],
+        [
+          1138,
+          2559
+        ],
+        [
+          1288,
+          798
+        ],
+        [
+          1288,
+          2559
+        ]
+      ],
+      "text": "四方丸乗入松ノ木彫物",
+      "confidence": 0.775,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0009",
+      "ocr_id": 8,
+      "bbox": [
+        [
+          985,
+          815
+        ],
+        [
+          985,
+          1151
+        ],
+        [
+          1105,
+          815
+        ],
+        [
+          1105,
+          1151
+        ]
+      ],
+      "text": "中分廻",
+      "confidence": 0.843,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0010",
+      "ocr_id": 9,
+      "bbox": [
+        [
+          819,
+          518
+        ],
+        [
+          819,
+          787
+        ],
+        [
+          929,
+          518
+        ],
+        [
+          929,
+          787
+        ]
+      ],
+      "text": "天目",
+      "confidence": 0.751,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0011",
+      "ocr_id": 10,
+      "bbox": [
+        [
+          630,
+          662
+        ],
+        [
+          630,
+          1256
+        ],
+        [
+          760,
+          662
+        ],
+        [
+          760,
+          1256
+        ]
+      ],
+      "text": "天目七種",
+      "confidence": 0.803,
+      "vertical": true,
+      "type": "body"
+    }
+  ],
+  "raw_text": "金輪寺巻中次フキ薬器\n籃器寸切紹鴎ウツシ棗\n蓋品々附内張ノコト\n袋御長緒\n此度\n金入純子\n金\n四方丸乗入松ノ木彫物\n中分廻\n天目\n天目七種"
+}

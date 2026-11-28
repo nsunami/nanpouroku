@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>校正 — 南方録</title>
+<style>
+  :root { --paper:#f7f2e8; --paper-2:#fffdf8; --ink:#1f1b16; --muted:#6f6252; --line:#ded2bd; --accent:#8b3a2e; --green:#2f6b4f; --amber:#8a5a12; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font-family:system-ui,-apple-system,"Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif; font-size:14px; }
+  header { padding:1.2rem 1rem; border-bottom:1px solid var(--line); }
+  header h1 { margin:0 0 .3rem; font-size:1.1rem; }
+  header p { margin:0; color:var(--muted); font-size:.8rem; }
+  main { max-width:1100px; margin:0 auto; padding:1.2rem 1rem 4rem; }
+  section { margin-bottom:2rem; }
+  h2 { margin:0 0 .2rem; font-size:1rem; }
+  .meta { margin:0 0 .6rem; color:var(--muted); font-size:.78rem; }
+  .pages { display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:.35rem; }
+  a.page { display:flex; align-items:center; justify-content:space-between; gap:.4rem; padding:.4rem .55rem; border:1px solid var(--line); background:var(--paper-2); color:var(--ink); text-decoration:none; font-family:ui-monospace,SFMono-Regular,Consolas,monospace; font-size:.78rem; }
+  a.page:hover { border-color:var(--accent); }
+  .dot { width:.48rem; height:.48rem; border-radius:50%; background:var(--line); flex:none; }
+  .dot--ocr { background:#c9b9a0; }
+  .dot--review { background:#c99a3c; }
+  .dot--proofread { background:var(--green); }
+  .status { color:var(--muted); font-family:system-ui,sans-serif; font-size:.7rem; }
+  .legend { display:flex; gap:1rem; color:var(--muted); font-size:.75rem; margin-top:.5rem; }
+  .legend span { display:inline-flex; align-items:center; gap:.3rem; }
+</style>
+</head>
+<body>
+<header>
+  <h1>南方録 校正</h1>
+  <p>ページを選んでOCR本文を校正します。保存先は <code>text/</code> 以下のJSONです。</p>
+</header>
+<main>
+  {% for item in volumes %}
+  <section>
+    <h2>{{ item.volume.title }}</h2>
+    <p class="meta">{{ item.volume.label }} · {{ item.pages|length }}ページ</p>
+    <div class="pages">
+      {% for row in item.pages %}
+      <a class="page" href="/edit/{{ item.volume.id }}/{{ row.page.page_id.split('-', 1)[1] }}">
+        <span>{{ row.page.page_id.split('-', 1)[1] }}</span>
+        <span class="status">{% if row.status == 'proofread' %}校正済{% elif row.status == 'review' %}要確認{% else %}OCR未校正{% endif %}</span>
+        <span class="dot dot--{{ row.status }}"></span>
+      </a>
+      {% endfor %}
+    </div>
+  </section>
+  {% endfor %}
+
+  {% if not volumes %}
+  <p>取得済みのページがありません。先に <code>make fetch</code> と <code>make ocr</code> を実行してください。</p>
+  {% endif %}
+
+  <div class="legend">
+    <span><span class="dot dot--ocr"></span>OCR未校正</span>
+    <span><span class="dot dot--review"></span>要確認</span>
+    <span><span class="dot dot--proofread"></span>校正済</span>
+  </div>
+</main>
+</body>
+</html>

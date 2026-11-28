@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+
+{% block title %}{{ volume.title }} — 南方録 全文{% endblock %}
+
+{% block content %}
+<header class="volume-heading">
+  <p class="breadcrumb"><a href="{{ url('/volumes/') }}">冊子一覧</a> / {{ volume.label }}</p>
+  <h1>{{ volume.title }}</h1>
+  <p class="meta">{{ volume.spreads }}丁 · {{ stats.total }}ページ · 平均OCR信頼度 {{ '%.2f'|format(stats.average_confidence) }}</p>
+  <div class="stat-line">
+    <span class="badge badge--ocr">OCR未校正 {{ stats.ocr }}</span>
+    <span class="badge badge--review">要確認 {{ stats.review }}</span>
+    <span class="badge badge--proofread">校正済 {{ stats.proofread }}</span>
+  </div>
+  <p class="notice">
+    本文はOCRによる暫定版です。文字の誤り・行の順序・旁注の扱いなどに誤りを含みます。
+    画像を正本として参照してください。
+  </p>
+</header>
+
+<div class="page-grid">
+  {% for page in pages %}
+  <a class="page-card" href="{{ url('/' ~ volume.id ~ '/' ~ page.slug ~ '/') }}">
+    <img src="{{ url('/' ~ page.image['800']) }}"
+         alt="{{ volume.label }} {{ page.slug }} のサムネイル"
+         loading="lazy" width="800" height="1041">
+    <span class="page-card__meta">
+      <span>{{ page.slug }}</span>
+      <span class="dot dot--{{ page.status }}" title="{{ page.status_label }}"></span>
+    </span>
+  </a>
+  {% endfor %}
+</div>
+
+<nav class="volume-footer">
+  <a href="{{ url('/volumes/') }}">← 冊子一覧</a>
+  <a href="{{ url('/' ~ volume.id ~ '/p001/') }}">先頭ページ →</a>
+</nav>
+{% endblock %}

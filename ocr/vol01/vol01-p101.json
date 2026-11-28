@@ -1,0 +1,322 @@
+{
+  "page_id": "vol01-p101",
+  "volume": "vol01",
+  "spread": 51,
+  "side": "right",
+  "source": {
+    "archive": "国立公文書館デジタルアーカイブ",
+    "item_id": "4350741",
+    "canvas_id": "C102559309800",
+    "canvas_index": 51,
+    "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C102559309800/iiif/M2018052914124843446_0051.jp2/pct:50,0,50,100/3000,/0/native.jpg",
+    "license": "PD"
+  },
+  "engine": {
+    "name": "NDL古典籍OCR-Lite",
+    "version": "39e076f3807840e44256eb8d0796301192a15b73",
+    "license": "CC BY 4.0"
+  },
+  "image": {
+    "width": 2305,
+    "height": 3000
+  },
+  "preprocessing": {
+    "stamp_mask": {
+      "sides": [
+        "right"
+      ],
+      "x_min": 0.8,
+      "y_min": 0.93
+    },
+    "discarded_lines": 0
+  },
+  "lines": [
+    {
+      "id": "l0001",
+      "ocr_id": 0,
+      "bbox": [
+        [
+          1460,
+          477
+        ],
+        [
+          1460,
+          1352
+        ],
+        [
+          1603,
+          477
+        ],
+        [
+          1603,
+          1352
+        ]
+      ],
+      "text": "香炉ノ足向ヤウ",
+      "confidence": 0.83,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0002",
+      "ocr_id": 1,
+      "bbox": [
+        [
+          1286,
+          477
+        ],
+        [
+          1286,
+          1606
+        ],
+        [
+          1436,
+          477
+        ],
+        [
+          1436,
+          1606
+        ]
+      ],
+      "text": "正面香炉順逆香炉",
+      "confidence": 0.801,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0003",
+      "ocr_id": 2,
+      "bbox": [
+        [
+          1105,
+          479
+        ],
+        [
+          1105,
+          1349
+        ],
+        [
+          1267,
+          479
+        ],
+        [
+          1267,
+          1349
+        ]
+      ],
+      "text": "違棚机床規矩",
+      "confidence": 0.778,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0004",
+      "ocr_id": 3,
+      "bbox": [
+        [
+          941,
+          485
+        ],
+        [
+          941,
+          1181
+        ],
+        [
+          1091,
+          485
+        ],
+        [
+          1091,
+          1181
+        ]
+      ],
+      "text": "書院画飾",
+      "confidence": 0.741,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0005",
+      "ocr_id": 4,
+      "bbox": [
+        [
+          763,
+          471
+        ],
+        [
+          763,
+          2370
+        ],
+        [
+          924,
+          471
+        ],
+        [
+          924,
+          2370
+        ]
+      ],
+      "text": "一添置規矩続カ子総中子カ子外シ",
+      "confidence": 0.846,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0006",
+      "ocr_id": 5,
+      "bbox": [
+        [
+          596,
+          504
+        ],
+        [
+          596,
+          1717
+        ],
+        [
+          749,
+          504
+        ],
+        [
+          749,
+          1717
+        ]
+      ],
+      "text": "台子五十枚切紙之内",
+      "confidence": 0.867,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0007",
+      "ocr_id": 6,
+      "bbox": [
+        [
+          424,
+          645
+        ],
+        [
+          424,
+          1628
+        ],
+        [
+          558,
+          645
+        ],
+        [
+          558,
+          1628
+        ]
+      ],
+      "text": "三種極貞上下",
+      "confidence": 0.78,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0008",
+      "ocr_id": 7,
+      "bbox": [
+        [
+          248,
+          658
+        ],
+        [
+          248,
+          1580
+        ],
+        [
+          385,
+          658
+        ],
+        [
+          385,
+          1580
+        ]
+      ],
+      "text": "同一種ノ別三",
+      "confidence": 0.663,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0009",
+      "ocr_id": 9,
+      "bbox": [
+        [
+          45,
+          267
+        ],
+        [
+          45,
+          1411
+        ],
+        [
+          205,
+          267
+        ],
+        [
+          205,
+          1411
+        ]
+      ],
+      "text": "青磁雲龍雲龍",
+      "confidence": 0.312,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0010",
+      "ocr_id": 10,
+      "bbox": [
+        [
+          47,
+          662
+        ],
+        [
+          47,
+          1580
+        ],
+        [
+          204,
+          662
+        ],
+        [
+          204,
+          1580
+        ]
+      ],
+      "text": "青磁雲龍二",
+      "confidence": 0.659,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0011",
+      "ocr_id": 8,
+      "bbox": [
+        [
+          68,
+          230
+        ],
+        [
+          68,
+          296
+        ],
+        [
+          131,
+          230
+        ],
+        [
+          131,
+          296
+        ]
+      ],
+      "text": "又",
+      "confidence": 0.357,
+      "vertical": true,
+      "type": "body"
+    }
+  ],
+  "raw_text": "香炉ノ足向ヤウ\n正面香炉順逆香炉\n違棚机床規矩\n書院画飾\n一添置規矩続カ子総中子カ子外シ\n台子五十枚切紙之内\n三種極貞上下\n同一種ノ別三\n青磁雲龍雲龍\n青磁雲龍二\n又"
+}

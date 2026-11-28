@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+
+{% block title %}校正状況 — 南方録 全文{% endblock %}
+
+{% block content %}
+<header class="page-heading">
+  <p class="kicker">Progress</p>
+  <h1>校正状況</h1>
+  <p class="lead">OCR暫定版から、どこまで人が確認したかの進捗です。</p>
+</header>
+
+<div class="progress-summary">
+  <div><span class="progress-number">{{ stats.total }}</span><span>公開ページ</span></div>
+  <div><span class="progress-number">{{ stats.proofread }}</span><span>校正済</span></div>
+  <div><span class="progress-number">{{ stats.review }}</span><span>要確認</span></div>
+  <div><span class="progress-number">{{ stats.ocr }}</span><span>OCR未校正</span></div>
+</div>
+
+<div class="progress-table">
+  {% for item in volumes %}
+  <article class="progress-row {% if not item.fetched %}is-pending{% endif %}">
+    <div class="progress-row__head">
+      <h2>
+        {% if item.url %}<a href="{{ item.url }}">{{ item.volume.title }}</a>{% else %}{{ item.volume.title }}{% endif %}
+      </h2>
+      <span class="meta">
+        {% if item.fetched %}
+        {{ item.stats.proofread }} / {{ item.stats.total }} ページ校正済（{{ item.stats.proofread_percent }}%）
+        {% else %}
+        未取得
+        {% endif %}
+      </span>
+    </div>
+    <div class="bar" aria-label="校正率">
+      <span style="width: {{ item.stats.proofread_percent if item.fetched else 0 }}%"></span>
+    </div>
+    {% if item.fetched %}
+    <div class="stat-line">
+      <span>OCR未校正 {{ item.stats.ocr }}</span>
+      <span>要確認 {{ item.stats.review }}</span>
+      <span>校正済 {{ item.stats.proofread }}</span>
+      <span>平均信頼度 {{ '%.2f'|format(item.stats.average_confidence) }}</span>
+    </div>
+    {% endif %}
+  </article>
+  {% endfor %}
+</div>
+
+<p class="footnote">
+  「校正済」は、原本画像と照合して本文を確認したページです。
+  旁注・見出し・判読不能箇所の扱いはページごとに異なります。
+</p>
+{% endblock %}

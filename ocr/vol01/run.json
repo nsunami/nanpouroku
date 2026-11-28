@@ -1,0 +1,21 @@
+{
+  "volume": "vol01",
+  "ran_at": "2026-11-28T22:44:28.592806+00:00",
+  "engine": {
+    "name": "NDL古典籍OCR-Lite",
+    "version": "39e076f3807840e44256eb8d0796301192a15b73",
+    "license": "CC BY 4.0"
+  },
+  "pages": 112,
+  "normalized": 112,
+  "failed": [],
+  "stamp_mask": {
+    "sides": [
+      "right"
+    ],
+    "x_min": 0.8,
+    "y_min": 0.93
+  },
+  "masked_pages": 56,
+  "discarded_stamp_lines": 0
+}

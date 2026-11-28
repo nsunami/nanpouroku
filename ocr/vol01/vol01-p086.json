@@ -1,0 +1,166 @@
+{
+  "page_id": "vol01-p086",
+  "volume": "vol01",
+  "spread": 43,
+  "side": "left",
+  "source": {
+    "archive": "国立公文書館デジタルアーカイブ",
+    "item_id": "4350741",
+    "canvas_id": "C102559309000",
+    "canvas_index": 43,
+    "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C102559309000/iiif/M2018052914124843446_0043.jp2/pct:0,0,50,100/3000,/0/native.jpg",
+    "license": "PD"
+  },
+  "engine": {
+    "name": "NDL古典籍OCR-Lite",
+    "version": "39e076f3807840e44256eb8d0796301192a15b73",
+    "license": "CC BY 4.0"
+  },
+  "image": {
+    "width": 2305,
+    "height": 3000
+  },
+  "preprocessing": {
+    "stamp_mask": {
+      "sides": [
+        "right"
+      ],
+      "x_min": 0.8,
+      "y_min": 0.93
+    },
+    "discarded_lines": 0
+  },
+  "lines": [
+    {
+      "id": "l0001",
+      "ocr_id": 0,
+      "bbox": [
+        [
+          2022,
+          690
+        ],
+        [
+          2022,
+          1791
+        ],
+        [
+          2174,
+          690
+        ],
+        [
+          2174,
+          1791
+        ]
+      ],
+      "text": "吟味珍肴大酒禁之",
+      "confidence": 0.83,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0002",
+      "ocr_id": 1,
+      "bbox": [
+        [
+          1840,
+          819
+        ],
+        [
+          1840,
+          1331
+        ],
+        [
+          1981,
+          819
+        ],
+        [
+          1981,
+          1331
+        ]
+      ],
+      "text": "懐石ノ号",
+      "confidence": 0.819,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0003",
+      "ocr_id": 2,
+      "bbox": [
+        [
+          1482,
+          721
+        ],
+        [
+          1482,
+          1265
+        ],
+        [
+          1628,
+          721
+        ],
+        [
+          1628,
+          1265
+        ]
+      ],
+      "text": "新鮮",
+      "confidence": 0.345,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0004",
+      "ocr_id": 3,
+      "bbox": [
+        [
+          973,
+          659
+        ],
+        [
+          973,
+          1646
+        ],
+        [
+          1120,
+          659
+        ],
+        [
+          1120,
+          1646
+        ]
+      ],
+      "text": "一関翰金八郎",
+      "confidence": 0.441,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0005",
+      "ocr_id": 4,
+      "bbox": [
+        [
+          622,
+          776
+        ],
+        [
+          622,
+          1560
+        ],
+        [
+          783,
+          776
+        ],
+        [
+          783,
+          1560
+        ]
+      ],
+      "text": "十一月十一日",
+      "confidence": 0.398,
+      "vertical": true,
+      "type": "body"
+    }
+  ],
+  "raw_text": "吟味珍肴大酒禁之\n懐石ノ号\n新鮮\n一関翰金八郎\n十一月十一日"
+}

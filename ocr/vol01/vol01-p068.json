@@ -1,0 +1,270 @@
+{
+  "page_id": "vol01-p068",
+  "volume": "vol01",
+  "spread": 34,
+  "side": "left",
+  "source": {
+    "archive": "国立公文書館デジタルアーカイブ",
+    "item_id": "4350741",
+    "canvas_id": "C102559308100",
+    "canvas_index": 34,
+    "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C102559308100/iiif/M2018052914124843446_0034.jp2/pct:0,0,50,100/3000,/0/native.jpg",
+    "license": "PD"
+  },
+  "engine": {
+    "name": "NDL古典籍OCR-Lite",
+    "version": "39e076f3807840e44256eb8d0796301192a15b73",
+    "license": "CC BY 4.0"
+  },
+  "image": {
+    "width": 2305,
+    "height": 3000
+  },
+  "preprocessing": {
+    "stamp_mask": {
+      "sides": [
+        "right"
+      ],
+      "x_min": 0.8,
+      "y_min": 0.93
+    },
+    "discarded_lines": 0
+  },
+  "lines": [
+    {
+      "id": "l0001",
+      "ocr_id": 0,
+      "bbox": [
+        [
+          2047,
+          650
+        ],
+        [
+          2047,
+          1726
+        ],
+        [
+          2192,
+          650
+        ],
+        [
+          2192,
+          1726
+        ]
+      ],
+      "text": "一種心アル道具ノコト",
+      "confidence": 0.802,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0002",
+      "ocr_id": 1,
+      "bbox": [
+        [
+          1854,
+          487
+        ],
+        [
+          1854,
+          1022
+        ],
+        [
+          1994,
+          487
+        ],
+        [
+          1994,
+          1022
+        ]
+      ],
+      "text": "菓子ノ会",
+      "confidence": 0.838,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0003",
+      "ocr_id": 2,
+      "bbox": [
+        [
+          1691,
+          484
+        ],
+        [
+          1691,
+          1108
+        ],
+        [
+          1837,
+          484
+        ],
+        [
+          1837,
+          1108
+        ]
+      ],
+      "text": "壺口切会",
+      "confidence": 0.733,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0004",
+      "ocr_id": 3,
+      "bbox": [
+        [
+          1513,
+          669
+        ],
+        [
+          1513,
+          1187
+        ],
+        [
+          1634,
+          669
+        ],
+        [
+          1634,
+          1187
+        ]
+      ],
+      "text": "火桐ノコト",
+      "confidence": 0.744,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0005",
+      "ocr_id": 4,
+      "bbox": [
+        [
+          1344,
+          676
+        ],
+        [
+          1344,
+          1257
+        ],
+        [
+          1455,
+          676
+        ],
+        [
+          1455,
+          1257
+        ]
+      ],
+      "text": "香出スヿ",
+      "confidence": 0.791,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0006",
+      "ocr_id": 5,
+      "bbox": [
+        [
+          1167,
+          670
+        ],
+        [
+          1167,
+          1837
+        ],
+        [
+          1298,
+          670
+        ],
+        [
+          1298,
+          1837
+        ]
+      ],
+      "text": "茶ノ服心用ノコト口伝",
+      "confidence": 0.855,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0007",
+      "ocr_id": 6,
+      "bbox": [
+        [
+          990,
+          656
+        ],
+        [
+          990,
+          1559
+        ],
+        [
+          1118,
+          656
+        ],
+        [
+          1118,
+          1559
+        ]
+      ],
+      "text": "茶入心用ノコト",
+      "confidence": 0.822,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0008",
+      "ocr_id": 7,
+      "bbox": [
+        [
+          816,
+          509
+        ],
+        [
+          816,
+          998
+        ],
+        [
+          950,
+          509
+        ],
+        [
+          950,
+          998
+        ]
+      ],
+      "text": "月ノ会",
+      "confidence": 0.851,
+      "vertical": true,
+      "type": "body"
+    },
+    {
+      "id": "l0009",
+      "ocr_id": 8,
+      "bbox": [
+        [
+          632,
+          678
+        ],
+        [
+          632,
+          2181
+        ],
+        [
+          792,
+          678
+        ],
+        [
+          792,
+          2181
+        ]
+      ],
+      "text": "良夜ノコト節序ノ部ニ出",
+      "confidence": 0.877,
+      "vertical": true,
+      "type": "body"
+    }
+  ],
+  "raw_text": "一種心アル道具ノコト\n菓子ノ会\n壺口切会\n火桐ノコト\n香出スヿ\n茶ノ服心用ノコト口伝\n茶入心用ノコト\n月ノ会\n良夜ノコト節序ノ部ニ出"
+}
